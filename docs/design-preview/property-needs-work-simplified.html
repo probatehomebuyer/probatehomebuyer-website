@@ -299,6 +299,38 @@ section.content-section{padding:85px 0}
  .ih-close .ih-button{margin-top:22px}
 }
 
+
+/* Balanced editorial decision comparison */
+.nw-decision{max-width:1040px}
+.nw-decision-intro{max-width:740px;margin-bottom:33px}
+.nw-decision-intro h2{margin:0 0 12px;color:#102a3d;font:500 clamp(32px,3.1vw,43px)/1.18 Georgia,"Times New Roman",serif;letter-spacing:-.032em}
+.nw-decision-intro>p:last-child{max-width:650px;margin:0;color:#62737c;font-size:15px;line-height:1.65}
+.nw-decision-options{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px;align-items:start}
+.nw-option{border-top:2px solid #cdb98d;padding:22px 4px 18px}
+.nw-option-label{display:block;margin-bottom:10px;color:#9b8051;font-size:11px;letter-spacing:.12em;text-transform:uppercase;font-weight:800}
+.nw-option h3{margin:0 0 11px;color:#183448;font-size:20px;line-height:1.35;font-weight:750}
+.nw-option p{max-width:465px;margin:0;color:#5d707b;font-size:15px;line-height:1.7}
+.nw-decision-bottom{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,.88fr);gap:48px;border-top:1px solid #e3ded4;padding:25px 0 5px;margin-top:13px}
+.nw-decision-bottom p{margin:0 0 12px;color:#596c77;font-size:14px;line-height:1.7}
+.nw-decision-bottom strong{color:#233b4c}
+.nw-decision-bottom .nw-belongings{font-size:13px;color:#71808a}
+.nw-decision-links{display:grid;align-content:start;gap:0}
+.nw-decision-links a{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:9px 0;color:#183448;font-size:13px;font-weight:700;line-height:1.45;text-decoration:none;border-bottom:1px solid #e3ded4}
+.nw-decision-links a:first-child{padding-top:0}
+.nw-decision-links a span{color:#a38655;font-size:18px}
+.nw-decision-links a:hover{text-decoration:underline;text-decoration-color:#c6a366;text-underline-offset:3px}
+.nw-decision .ih-legal-note{margin-top:12px!important;padding-top:13px;border-top:1px solid #e3ded4;max-width:none}
+@media(max-width:750px){
+ .nw-decision-intro{margin-bottom:22px}
+ .nw-decision-options{grid-template-columns:1fr;gap:12px}
+ .nw-option{padding:16px 2px 17px}
+ .nw-option h3{font-size:18px}
+ .nw-option p{font-size:14px}
+ .nw-decision-bottom{grid-template-columns:1fr;gap:14px;padding-top:21px}
+ .nw-decision-links{max-width:500px}
+ .nw-decision-intro h2{font-size:33px}
+}
+
 </style>
 </head>
 <body>
@@ -387,20 +419,29 @@ section.content-section{padding:85px 0}
   </div>
 </section>
 
-<section class="ih-section" aria-labelledby="nw-compare-heading">
-  <div class="ih-shell ih-info-grid">
+<section class="ih-section nw-decision-section" aria-labelledby="nw-compare-heading">
+<div class="ih-shell nw-decision">
+  <div class="nw-decision-intro">
+    <p class="ih-eyebrow">Making the right decision</p>
+    <h2 id="nw-compare-heading">Repair first, or sell as it is?</h2>
+    <p>Both are worth considering. The best route depends on the house, the costs and what the estate needs.</p>
+  </div>
+  <div class="nw-decision-options">
+    <article class="nw-option"><span class="nw-option-label">Option 01</span><h3>Repair before selling</h3><p>Doing the work may help achieve a higher sale price. But the estate pays for repairs, clearance and holding costs, and the sale can still fall through.</p></article>
+    <article class="nw-option"><span class="nw-option-label">Option 02</span><h3>Sell the property as-is</h3><p>A direct offer may be lower, but the buyer takes on the works and associated risk. You can explore an offer without doing the repairs first.</p></article>
+  </div>
+  <div class="nw-decision-bottom">
     <div>
-      <p class="ih-eyebrow">Making the right decision</p>
-      <h2 id="nw-compare-heading">Is it worth doing the repairs first?</h2>
+      <p><strong>Compare what the estate actually receives after costs</strong> — not just the sale price. Take independent advice before agreeing a sale.</p>
+      <p class="nw-belongings">Valuable or disputed belongings should be dealt with carefully before anything is removed.</p>
     </div>
-    <div>
-      <p>Sometimes repairing a house and selling through an estate agent will produce a higher price. But you also need to consider builders, clearance, holding costs, delays and the risk of the sale falling through.</p>
-      <p>A direct offer can be lower than the open-market value because the buyer takes on the works and risk. Executors should compare likely <strong>net proceeds</strong> and take independent advice before agreeing a sale.</p>
-      <p>If there are valuable or disputed belongings in the property, take appropriate advice before disposing of estate items. We can discuss the condition and contents before everything is cleared.</p>
-      <p class="ih-link-line"><a href="https://probatehomebuyer.co.uk/blog/sell-inherited-house-needs-renovation/">Read about selling a house needing renovation</a><a href="https://probatehomebuyer.co.uk/probate-guide/clearing-an-inherited-house/">Guidance on house clearance</a></p>
-      <p class="ih-legal-note">General information only, not legal, valuation or tax advice. Executors should take independent professional advice where needed.</p>
+    <div class="nw-decision-links">
+      <a href="https://probatehomebuyer.co.uk/blog/sell-inherited-house-needs-renovation/">Selling a house needing renovation <span aria-hidden="true">→</span></a>
+      <a href="https://probatehomebuyer.co.uk/probate-guide/clearing-an-inherited-house/">Guidance on house clearance <span aria-hidden="true">→</span></a>
     </div>
   </div>
+  <p class="ih-legal-note">General information only, not legal, valuation or tax advice. Executors should take independent professional advice where needed.</p>
+</div>
 </section>
 
 <section class="ih-section ih-faq" aria-labelledby="nw-faq-heading">
