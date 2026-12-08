@@ -1,0 +1,357 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Probate Property Guide — Design Preview | Probate Home Buyer</title>
+<meta name="description" content="Unpublished design preview for the probate property guide index.">
+<link rel="icon" type="image/png" href="https://probatehomebuyer.co.uk/favicon.png">
+<style>
+/* Approved natural Probate Home Buyer homepage 2026-12-08. Scoped by inclusion on index.html only. */
+:root{--navy:#183448;--navy-deep:#102a3d;--ink:#243340;--muted:#65717a;--cream:#f8f6f1;--warm:#f1ede4;--line:#e4e2dc;--gold:#c6a366;--white:#fff;--radius:6px}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:128px}
+body{margin:0;background:#fff;color:var(--ink);font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}
+a{color:inherit} a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #b98a36;outline-offset:3px}
+img{display:block;max-width:100%} .shell{width:min(1160px,calc(100% - 64px));margin-inline:auto}
+.preview-bar{padding:7px 20px;background:#e6e9eb;text-align:center;font-size:12px;letter-spacing:.025em;color:#394c59}
+.preview-bar a{font-weight:750;text-decoration:underline}
+.site-header{position:sticky;top:0;z-index:20;border-bottom:1px solid var(--line);background:rgba(255,255,255,.98)}
+.header-inner{min-height:100px;padding:13px 0;display:flex;align-items:center;gap:16px}
+.brand{flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;max-width:110px;text-decoration:none}.brand img{display:block;width:100px;height:72px;object-fit:contain}
+.nav{display:flex;gap:13px;align-items:center;margin-left:auto;min-width:0}
+.nav a,.nav-more summary{font-size:12px;font-weight:650;text-decoration:none;color:#344654;white-space:nowrap}
+.nav a:hover,.nav-more summary:hover{color:#a67931}
+.nav-more{position:relative;flex:0 0 auto}
+.nav-more summary{display:flex;align-items:center;gap:5px;cursor:pointer;list-style:none}
+.nav-more summary::-webkit-details-marker{display:none}
+.nav-more summary span{font-size:15px;line-height:1;color:#8c774f}
+.nav-more summary:focus-visible,.mobile-nav summary:focus-visible{outline:3px solid #b98a36;outline-offset:4px}
+.nav-more .more-links{position:absolute;z-index:40;right:0;top:calc(100% + 18px);display:flex;flex-direction:column;gap:0;min-width:200px;padding:8px;border:1px solid #e3e1db;border-radius:5px;background:#fff;box-shadow:0 12px 28px rgba(21,46,62,.14)}
+.nav-more .more-links a{display:block;min-height:42px;padding:10px 12px;border-radius:4px;line-height:1.35;white-space:normal;font-size:13px}
+.nav-more .more-links a:hover{background:#f8f6f1}
+.header-cta{display:flex;align-items:center;gap:16px}.header-call{font-size:13px;font-weight:750;text-decoration:none;white-space:nowrap}
+.button,.small-button{display:inline-flex;align-items:center;justify-content:center;gap:12px;background:var(--navy);color:#fff;text-decoration:none;border:1px solid var(--navy);border-radius:4px;cursor:pointer;transition:background .2s ease;font-weight:750}
+.button:hover,.small-button:hover{background:#274d65}.small-button{min-height:43px;padding:0 17px;font-size:13px}
+.mobile-tools{display:none}.mobile-tools a{display:flex;align-items:center;justify-content:center;text-decoration:none;min-width:39px;min-height:39px;font-weight:750;color:var(--navy)}
+.mobile-nav{display:none}
+.hero{background:var(--cream);overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1.03fr) minmax(0,.97fr);align-items:center;gap:44px;width:min(1160px,calc(100% - 64px));min-height:0;margin:0 auto;padding:56px 0 64px}
+.hero-copy{min-width:0;padding:0;display:flex;flex-direction:column;justify-content:center}
+.eyebrow{margin:0 0 17px;color:#976f37;font-size:11px;font-weight:800;letter-spacing:.15em;text-transform:uppercase}
+h1,h2,h3{margin-top:0;color:var(--navy-deep)}
+h1,h2{font-family:Georgia,"Times New Roman",serif;font-weight:500;letter-spacing:-.035em}
+h1{max-width:630px;margin:0 0 20px;font-size:clamp(42px,4.3vw,64px);line-height:1.1}
+.hero-lead{max-width:490px;margin:0 0 26px;font-size:17px;line-height:1.64;color:#485964}
+.estimate{width:min(100%,535px)}
+.estimate label{display:block;margin-bottom:9px;color:#253b4d;font-size:13px;font-weight:750}
+.estimate-row{display:flex;align-items:stretch;gap:8px}
+.estimate input{min-width:0;flex:1;min-height:56px;padding:0 17px;border:1px solid #cfd5d6;border-radius:4px;background:#fff;color:#1a3143;font:inherit;font-size:16px}
+.estimate button{min-width:205px;min-height:56px;padding:11px 18px;border:1px solid var(--navy);border-radius:4px;background:var(--navy);color:#fff;cursor:pointer;font:inherit;font-size:14px;line-height:1.25;font-weight:750}
+.estimate button:hover{background:#244b64}
+.assurances{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:20px 0 0;padding:16px 0 0;border-top:1px solid #e5e1d8;list-style:none;color:#475965;font-size:12px}
+.assurances li{display:flex;align-items:flex-start;gap:9px;line-height:1.4;font-weight:650}
+.assurances li:before{content:"✓";display:grid;place-items:center;flex:0 0 22px;width:22px;height:22px;border:1px solid #d8e2d9;border-radius:50%;background:#edf3ed;color:#42634c;font-size:12px;font-weight:800;line-height:1}
+.hero-visual{position:relative;width:100%;height:450px;min-height:0;background:#e2dcd1;overflow:hidden;border-radius:5px}
+.hero-visual img{display:block;width:100%;height:100%;object-fit:cover;object-position:center 53%;filter:saturate(.9) contrast(.98)}
+.hero-reviews{margin:16px 0 0;font-size:13px;line-height:1.5}.hero-reviews a{color:var(--navy);font-weight:700;text-decoration:underline;text-decoration-color:var(--gold);text-underline-offset:4px}.hero-reviews a:hover{color:#855e2d}
+section.content-section{padding:85px 0}
+.section-heading{display:flex;align-items:end;justify-content:space-between;gap:26px;margin-bottom:33px}
+.section-heading h2{margin:0;font-size:clamp(33px,3.1vw,47px);line-height:1.2}
+.section-heading p{margin:10px 0 0;max-width:660px;color:var(--muted);font-size:15px}
+.text-link{color:var(--navy);font-size:13px;text-decoration:none;border-bottom:1px solid var(--gold);padding-bottom:3px;font-weight:750;white-space:nowrap}
+.text-link:hover{color:#8f6b32}
+.purchases{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:21px;align-items:stretch}
+.purchase{display:flex;flex-direction:column;min-width:0;border:1px solid var(--line);background:#fff}
+.purchase-photo{position:relative;display:block;width:100%;height:238px;flex:0 0 auto;overflow:hidden;background:#e7e4dd}
+.purchase-photo img{position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:cover;object-position:center center}
+.purchase-body{flex:1;padding:22px 23px 24px}
+.purchase-label{color:#8b724d;font-size:10px;font-weight:800;letter-spacing:.12em;text-transform:uppercase}
+.purchase h3{margin:8px 0 6px;font-size:19px;font-weight:700;letter-spacing:-.02em}
+.purchase p{margin:0;color:#66747d;font-size:13px;line-height:1.6}
+.approach{background:var(--cream)}
+.approach-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:80px;align-items:start}
+.approach-copy h2{font-size:clamp(34px,3.1vw,46px);line-height:1.16;margin:0 0 19px}
+.approach-copy p:not(.eyebrow){max-width:390px;color:var(--muted);font-size:15px}
+.approach-copy a{display:inline-block;margin-top:13px}
+.step{display:grid;grid-template-columns:56px 1fr;gap:26px;padding:24px 0;border-top:1px solid #d9d6ce}
+.step:last-child{border-bottom:1px solid #d9d6ce}
+.number{font:500 31px/1.2 Georgia,"Times New Roman",serif;color:#ad8e5b}
+.step h3{font-size:20px;margin:0 0 5px}.step p{font-size:14px;color:var(--muted);max-width:470px;margin:0;line-height:1.6}
+.help-grid{display:grid;grid-template-columns:1fr 1fr;gap:67px;align-items:center}
+.help-image{width:100%;height:430px;object-fit:cover;filter:saturate(.87)}
+.help-copy h2{font-size:clamp(33px,3vw,45px);line-height:1.2;margin:0 0 18px}
+.help-copy p:not(.eyebrow){color:var(--muted);max-width:500px;margin:0 0 20px;font-size:15px}
+.help-copy ul{margin:0 0 28px;padding:0;list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:28px;row-gap:0;font-size:14px}
+.help-copy li{position:relative;padding:16px 4px 16px 24px;border-bottom:1px solid var(--line);line-height:1.5}
+.help-copy li:before{content:"";position:absolute;top:24px;left:0;width:8px;height:8px;border-radius:50%;background:#b79b69}
+.minor-links{display:flex;gap:21px;flex-wrap:wrap}
+.faq{background:#f7f8f7}
+.faq h2{font-size:clamp(32px,3vw,44px);margin-bottom:30px}
+.faq-items{max-width:870px}
+.faq-items details{border-top:1px solid #dbdeda;padding:17px 0}
+.faq-items details:last-child{border-bottom:1px solid #dbdeda}
+.faq-items summary{cursor:pointer;display:flex;align-items:center;justify-content:space-between;font-weight:700;color:var(--navy);list-style:none}
+.faq-items summary::-webkit-details-marker{display:none}
+.faq-items summary:after{content:"+";font-size:24px;font-weight:350;color:#7a8a92}
+.faq-items details[open] summary:after{content:"−"}
+.faq-items p{font-size:14px;line-height:1.7;color:var(--muted);margin:8px 36px 0 0}
+.final{padding:66px 0;background:var(--navy-deep);color:#fff}
+.final-grid{display:flex;align-items:center;justify-content:space-between;gap:28px}
+.final h2{font:500 clamp(31px,3vw,44px)/1.2 Georgia,"Times New Roman",serif;letter-spacing:-.03em;color:#fff;margin:0 0 12px}
+.final p{margin:0;color:#d3dce0;font-size:15px}.final .button{background:#fff;color:var(--navy-deep);border-color:#fff;padding:16px 26px;white-space:nowrap}
+.footer{background:#f3f1eb;padding:48px 0 35px}
+.footer-main{display:grid;grid-template-columns:1.55fr 1fr 1fr;gap:60px}
+.footer-logo{width:163px;height:auto;max-height:80px;object-fit:contain;object-position:left center}
+.footer p,.footer a{color:#586771;font-size:12.5px;line-height:1.7}
+.footer h3{margin:0 0 13px;font-size:13px}
+.footer a{display:block;margin:8px 0;text-decoration:none}
+.footer a:hover{text-decoration:underline}
+.footer-bottom{display:flex;justify-content:space-between;gap:20px;border-top:1px solid #dcd9d1;margin-top:33px;padding-top:19px;color:#64707a;font-size:11.5px}
+@media(max-width:1300px){.header-call{display:none}}
+@media(max-width:1150px){
+ .header-inner{gap:12px}.nav{gap:9px}.nav a,.nav-more summary{font-size:11.5px}
+ .hero-copy{padding-left:0;padding-right:0}
+ h1{font-size:clamp(40px,4.5vw,58px)}
+}
+@media(max-width:1080px){
+ .nav,.header-cta{display:none}
+ .mobile-tools{display:flex;align-items:center;gap:8px;margin-left:auto}
+ .mobile-nav{display:block;position:relative}
+ .mobile-nav summary{display:flex;align-items:center;justify-content:center;gap:7px;min-height:43px;padding:8px 12px;border:1px solid #e0e3e2;border-radius:4px;background:#fff;cursor:pointer;font-size:13px;font-weight:700;list-style:none;color:var(--navy)}
+ .mobile-nav summary::-webkit-details-marker{display:none}
+ .mobile-nav summary:before{content:"☰";font-size:18px;font-weight:400}
+ .mobile-nav nav{position:absolute;right:0;top:calc(100% + 7px);z-index:60;width:min(315px,calc(100vw - 36px));max-height:min(70dvh,570px);overflow-y:auto;overscroll-behavior:contain;display:flex;flex-direction:column;gap:0;padding:9px;background:#fff;border:1px solid #e2e5e5;border-radius:5px;box-shadow:0 14px 32px rgba(20,48,67,.16)}
+ .mobile-nav nav a{display:block;padding:11px 13px;border-radius:4px;text-decoration:none;font-size:14px;line-height:1.35;color:#263e4f}
+ .mobile-nav nav a:hover{background:#f7f5ef}
+ .mobile-nav nav .mobile-menu-cta{margin:1px 0 8px;background:var(--navy);color:#fff;text-align:center;font-weight:750}
+ .mobile-nav nav .mobile-menu-cta:hover{background:#244b64}
+ .mobile-nav nav .mobile-menu-call{margin-top:8px;padding-top:14px;border-top:1px solid #e6e4de;color:var(--navy);font-weight:750}
+}
+@media(max-width:900px){
+ .shell{width:min(100% - 42px,720px)}
+ html{scroll-padding-top:109px}
+ .header-inner{min-height:85px;padding:10px 0;justify-content:space-between}
+ .brand{max-width:92px}.brand img{width:90px;height:64px}
+ .nav,.header-cta{display:none}.mobile-tools{display:flex;align-items:center;gap:8px;margin-left:auto}
+ .hero-grid{grid-template-columns:minmax(0,1fr);width:min(100% - 42px,720px);min-height:0;gap:25px;padding:40px 0 49px}.hero-copy{padding:0;max-width:none;margin:0;width:100%}
+ .hero-visual{min-height:0;height:350px}
+ .purchases{gap:14px}
+ .purchase-body{padding:16px 17px}
+ .approach-grid{grid-template-columns:1fr;gap:24px}
+ .help-grid{gap:28px}
+ .help-image{height:360px}
+ .footer-main{gap:32px}
+}
+@media(max-width:640px){
+ .shell{width:calc(100% - 36px)}
+ .preview-bar{font-size:10px;padding:8px 12px}
+ .hero-grid{width:calc(100% - 36px);gap:24px;padding:36px 0 38px}
+ .hero-copy{padding:0}
+ h1{font-size:clamp(39px,9.3vw,49px);line-height:1.09;margin-bottom:14px}
+ .eyebrow{margin-bottom:14px;font-size:10px}
+ .hero-lead{font-size:15px;line-height:1.6;margin-bottom:22px}
+ .estimate-row{display:grid;grid-template-columns:1fr;gap:9px}
+ .estimate input,.estimate button{min-height:52px;width:100%}
+ .assurances{grid-template-columns:1fr 1fr;gap:11px 15px;font-size:11.5px;margin-top:18px;padding-top:15px}
+ .assurances li:last-child{grid-column:1/-1}
+ .assurances li:before{width:20px;height:20px;flex-basis:20px}
+ .hero-visual{height:235px;min-height:0}
+ .hero-reviews{font-size:12px;margin-top:15px}
+ section.content-section{padding:56px 0}
+ .section-heading{display:block;margin-bottom:25px}
+ .section-heading h2{font-size:36px}.section-heading p{font-size:14px}
+ .section-heading .text-link{display:inline-block;margin-top:16px}
+ .purchases{grid-template-columns:1fr;gap:16px}
+ .purchase{display:grid;grid-template-columns:42% minmax(0,58%);height:auto;min-height:176px}
+ .purchase-photo{height:100%;min-height:176px}
+ .purchase-body{padding:16px 13px;min-width:0}
+ .purchase h3{font-size:17px;line-height:1.28}
+ .purchase p{font-size:12px;line-height:1.48}
+ .approach-copy h2,.help-copy h2{font-size:36px}
+ .step{grid-template-columns:43px 1fr;gap:13px;padding:17px 0}
+ .step h3{font-size:17px}.step p{font-size:13px}
+ .help-grid{grid-template-columns:1fr;gap:25px}
+ .help-image{height:260px}
+ .help-copy ul{grid-template-columns:1fr;gap:0}
+ .help-copy li{font-size:13px;padding:13px 4px 13px 22px}
+ .help-copy li:before{top:21px}
+ .faq h2{font-size:35px}.faq-items summary{font-size:14px}
+ .final{padding:49px 0}.final-grid{display:block}.final h2{font-size:36px}
+ .final .button{width:100%;margin-top:22px}
+ .footer{padding:35px 0}
+ .footer-main{grid-template-columns:1fr 1fr;gap:27px}
+ .footer-main>div:first-child{grid-column:1/-1}
+ .footer-bottom{display:block}
+}
+
+/* Existing live-site support retained for the redesign. */
+.whatsapp-chat{position:fixed;right:20px;bottom:22px;z-index:90;display:flex;align-items:center;justify-content:center;width:54px;height:54px;border-radius:50%;background:#25d366;color:white;box-shadow:0 7px 22px rgba(19,62,38,.23);text-decoration:none}
+.whatsapp-chat svg{width:29px;height:29px;display:block}
+.cookie-banner{position:fixed;z-index:1000;left:18px;right:18px;bottom:18px;display:none;align-items:center;gap:20px;justify-content:center;max-width:850px;margin-inline:auto;padding:18px 21px;background:#fff;color:#263e4f;border:1px solid #d9dfdf;box-shadow:0 10px 35px rgba(15,33,45,.19);border-radius:7px}
+.cookie-banner p{margin:0;flex:1;font-size:13px;line-height:1.5}
+.cookie-banner p a{color:#102a3d;text-decoration:underline}
+.cookie-banner button{min-height:42px;padding:9px 19px;background:#183448;color:#fff;font:700 13px/1.3 inherit;font-family:inherit;font-weight:700;border:0;border-radius:4px;cursor:pointer}
+@media(max-width:640px){.whatsapp-chat{right:12px;bottom:12px;width:48px;height:48px}.cookie-banner{left:10px;right:10px;bottom:10px;padding:14px;align-items:stretch;gap:12px;flex-direction:column}.cookie-banner button{width:100%;min-height:43px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.button,.small-button{transition:none}}
+
+/* Header stabilisation: always reserve sufficient space for navigation and CTA.
+   The desktop menu is intentionally shorter, with all guides in its submenu. */
+@media(min-width:1081px){
+  .header-inner{gap:20px}
+  .nav{display:flex;align-items:center;flex:0 1 auto;min-width:0;gap:clamp(10px,1.15vw,19px);margin-left:auto}
+  .nav>a,.nav-more>summary{display:inline-flex;align-items:center;flex:0 0 auto;min-height:44px;font-size:12px;line-height:1.25;white-space:nowrap}
+  .nav-more{flex:0 0 auto;min-width:max-content}
+  .nav-more>summary{gap:6px;cursor:pointer;list-style:none!important;list-style-type:none!important;white-space:nowrap}
+  .nav-more>summary::marker{content:""}
+  .nav-more>summary::-webkit-details-marker{display:none!important}
+  .nav-more .more-links{top:calc(100% + 3px);z-index:60}
+  .header-cta{display:flex;flex:0 0 auto;gap:0;margin-left:4px}
+  .header-call{display:none}
+  .header-cta .small-button{box-sizing:border-box;display:inline-flex;flex:0 0 auto;min-width:153px;min-height:46px;padding:10px 17px;white-space:nowrap;text-align:center;line-height:1.2;font-size:12px;font-weight:750}
+  .hero-grid{width:min(1160px,calc(100% - 64px));margin-inline:auto;grid-template-columns:minmax(0,1.03fr) minmax(0,.97fr);gap:44px}
+  .hero-visual{width:100%;max-width:100%;height:450px}
+}
+@media(min-width:1081px) and (max-width:1210px){
+  .header-inner{gap:12px}
+  .nav{gap:10px}
+  .nav>a,.nav-more>summary{font-size:11.5px}
+  .header-cta .small-button{min-width:144px;padding-inline:12px}
+}
+
+
+/* Probate guide index — a concise reading directory, not eight duplicated articles */
+.pg-hero{padding:64px 24px 60px;background:#f8f6f1;text-align:center}
+.pg-hero-inner{width:min(720px,100%);margin:0 auto;text-align:center}
+.pg-kicker{margin:0 0 16px;font-size:11px;font-weight:800;letter-spacing:.15em;color:#977341;text-transform:uppercase}
+.pg-hero h1{max-width:none;margin:0 0 14px;color:#102a3d;font:500 clamp(41px,4.2vw,59px)/1.14 Georgia,"Times New Roman",serif;letter-spacing:-.035em;text-align:center}
+.pg-lead{width:min(100%,590px);margin:0 auto;color:#60717b;font-size:16px;line-height:1.7}
+.pg-directory{padding:69px 0 83px;background:#fff}
+.pg-shell{width:min(1080px,calc(100% - 64px));margin:0 auto}
+.pg-group-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:75px}
+.pg-group{min-width:0}
+.pg-group h2{margin:0 0 18px;color:#102a3d;font:500 clamp(26px,2.5vw,33px)/1.23 Georgia,"Times New Roman",serif;letter-spacing:-.02em}
+.pg-guide-list{border-top:1px solid #e4ded5}
+.pg-guide{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:94px;padding:15px 1px 15px 0;border-bottom:1px solid #e4ded5;color:inherit;text-decoration:none}
+.pg-guide:hover .pg-guide-copy strong{color:#9b7640}
+.pg-guide-copy{display:flex;flex-direction:column;gap:5px;min-width:0}
+.pg-guide-copy strong{color:#193a4e;font-size:15px;line-height:1.3;font-weight:750}
+.pg-guide-copy>span{color:#697984;font-size:13px;line-height:1.6}
+.pg-arrow{flex:0 0 auto;color:#a68b5b;font-size:19px;font-weight:400;line-height:1}
+.pg-bottom{background:#183448;padding:48px 20px 53px}
+.pg-bottom-inner{width:min(690px,100%);margin:0 auto;text-align:center}
+.pg-bottom h2{margin:0 0 11px;color:#fff;font:500 clamp(29px,2.8vw,38px)/1.2 Georgia,"Times New Roman",serif;letter-spacing:-.025em}
+.pg-bottom p{margin:0 auto 22px;max-width:510px;color:#d6e2e8;font-size:14px;line-height:1.7}
+.pg-bottom a{display:inline-flex;justify-content:center;align-items:center;gap:12px;min-height:51px;padding:12px 23px;border:1px solid white;border-radius:4px;background:#fff;color:#183448;font-size:14px;font-weight:750;text-decoration:none}
+.pg-bottom a:hover{background:#efece5}
+.pg-preview{padding:7px 16px;text-align:center;font-size:12px;line-height:1.5;background:#e6e9eb;color:#445765}
+@media(max-width:900px){.pg-shell{width:min(100% - 42px,730px)}.pg-group-grid{gap:34px}.pg-directory{padding:55px 0 67px}}
+@media(max-width:690px){
+ .pg-hero{padding:40px 19px 44px}
+ .pg-hero h1{font-size:clamp(36px,9vw,44px)}
+ .pg-lead{font-size:14px;line-height:1.65}
+ .pg-directory{padding:39px 0 52px}
+ .pg-shell{width:calc(100% - 36px)}
+ .pg-group-grid{grid-template-columns:1fr;gap:39px}
+ .pg-group h2{font-size:27px;margin-bottom:13px}
+ .pg-guide{min-height:79px;padding:13px 1px 13px 0}
+ .pg-guide-copy strong{font-size:15px}
+ .pg-guide-copy>span{font-size:12.5px}
+ .pg-bottom{padding:39px 18px 44px}
+ .pg-bottom h2{font-size:32px}
+ .pg-bottom a{width:100%}
+}
+</style>
+</head>
+<body>
+<div class="pg-preview"><strong>DESIGN PREVIEW — not live.</strong> Article links open the current website.</div>
+<header class="site-header">
+  <div class="shell header-inner">
+    <a class="brand" href="https://probatehomebuyer.co.uk/" aria-label="Probate Home Buyer home"><img src="https://probatehomebuyer.co.uk/logo-stage1.webp" alt="Probate Home Buyer logo" width="188" height="77"></a>
+    <nav class="nav" aria-label="Main navigation">
+      <a href="https://probatehomebuyer.co.uk/sell-inherited-house/">Sell inherited house</a>
+      <a href="https://probatehomebuyer.co.uk/sell-probate-property-needing-work/">Property needs work</a>
+      <a href="https://probatehomebuyer.co.uk/areas-we-buy-in/">Areas we buy</a>
+      <a href="https://probatehomebuyer.co.uk/case-studies/">Recent purchases</a>
+      <details class="nav-more">
+        <summary>Guides <span aria-hidden="true">⌄</span></summary>
+        <div class="more-links">
+          <a href="https://probatehomebuyer.co.uk/probate-guide/">Probate guide</a>
+          <a href="https://probatehomebuyer.co.uk/probate-faqs/">Probate FAQs</a>
+          <a href="https://probatehomebuyer.co.uk/blog/">Articles &amp; advice</a>
+          <a href="https://probatehomebuyer.co.uk/sell-house-fast-cash-buyer/">Sell a house fast</a>
+        </div>
+      </details>
+      <a href="https://probatehomebuyer.co.uk/contact/">Contact</a>
+    </nav>
+    <div class="header-cta"><a class="header-call" href="tel:02071128874">0207 112 8874</a><a class="small-button" href="https://probatehomebuyer.co.uk/free-probate-property-offer/">Get a cash offer</a></div>
+    <div class="mobile-tools"><a href="tel:02071128874" aria-label="Call Probate Home Buyer">Call</a>
+      <details class="mobile-nav"><summary>Menu</summary>
+        <nav aria-label="Mobile navigation">
+          <a class="mobile-menu-cta" href="https://probatehomebuyer.co.uk/free-probate-property-offer/">Get a cash offer</a>
+          <a href="/">Home</a>
+          <a href="https://probatehomebuyer.co.uk/sell-inherited-house/">Sell inherited house</a>
+          <a href="https://probatehomebuyer.co.uk/sell-probate-property-needing-work/">Property needs work</a>
+          <a href="https://probatehomebuyer.co.uk/areas-we-buy-in/">Areas we buy</a>
+          <a href="https://probatehomebuyer.co.uk/probate-guide/">Probate guide</a>
+          <a href="https://probatehomebuyer.co.uk/probate-faqs/">Probate FAQs</a>
+          <a href="https://probatehomebuyer.co.uk/blog/">Articles &amp; advice</a>
+          <a href="https://probatehomebuyer.co.uk/case-studies/">Recent purchases</a>
+          <a href="https://probatehomebuyer.co.uk/contact/">Contact</a>
+          <a href="https://probatehomebuyer.co.uk/#how">How it works</a>
+          <a class="mobile-menu-call" href="tel:02071128874">Call 0207 112 8874</a>
+        </nav>
+      </details>
+    </div>
+  </div>
+</header>
+<main>
+<section class="pg-hero" aria-labelledby="pg-title">
+ <div class="pg-hero-inner">
+  <p class="pg-kicker">Guidance for executors and families</p>
+  <h1 id="pg-title">Probate property guide.</h1>
+  <p class="pg-lead">Straightforward information about probate, inherited homes and your options when a property needs to be sold.</p>
+ </div>
+</section>
+<section class="pg-directory" aria-label="Probate property articles">
+ <div class="pg-shell">
+  <div class="pg-group-grid">
+   <div class="pg-group">
+    <h2>Understanding probate</h2>
+    <div class="pg-guide-list">
+     <a class="pg-guide" href="https://probatehomebuyer.co.uk/probate-guide/what-is-probate/"><span class="pg-guide-copy"><strong>What is probate?</strong><span>What the process means when a property is involved.</span></span><span class="pg-arrow" aria-hidden="true">→</span></a>
+<a class="pg-guide" href="https://probatehomebuyer.co.uk/probate-guide/how-long-does-probate-take/"><span class="pg-guide-copy"><strong>How long does probate take?</strong><span>Timelines, delays and when to start preparing.</span></span><span class="pg-arrow" aria-hidden="true">→</span></a>
+<a class="pg-guide" href="https://probatehomebuyer.co.uk/probate-guide/can-you-sell-before-probate/"><span class="pg-guide-copy"><strong>Can you sell before probate?</strong><span>What you can arrange before the grant is issued.</span></span><span class="pg-arrow" aria-hidden="true">→</span></a>
+<a class="pg-guide" href="https://probatehomebuyer.co.uk/probate-guide/do-executors-need-to-agree/"><span class="pg-guide-copy"><strong>Do executors need to agree?</strong><span>Who has authority to make decisions about a sale.</span></span><span class="pg-arrow" aria-hidden="true">→</span></a>
+    </div>
+   </div>
+   <div class="pg-group">
+    <h2>Selling &amp; managing the property</h2>
+    <div class="pg-guide-list">
+     <a class="pg-guide" href="https://probatehomebuyer.co.uk/probate-guide/selling-a-house-in-probate/"><span class="pg-guide-copy"><strong>Selling a house in probate</strong><span>Practical steps for selling an inherited property.</span></span><span class="pg-arrow" aria-hidden="true">→</span></a>
+<a class="pg-guide" href="https://probatehomebuyer.co.uk/probate-guide/probate-property-valuation/"><span class="pg-guide-copy"><strong>Probate property valuation</strong><span>How valuations and the property's condition affect a sale.</span></span><span class="pg-arrow" aria-hidden="true">→</span></a>
+<a class="pg-guide" href="https://probatehomebuyer.co.uk/probate-guide/empty-inherited-property/"><span class="pg-guide-copy"><strong>Looking after an empty property</strong><span>Insurance, security and ongoing responsibilities.</span></span><span class="pg-arrow" aria-hidden="true">→</span></a>
+<a class="pg-guide" href="https://probatehomebuyer.co.uk/probate-guide/clearing-an-inherited-house/"><span class="pg-guide-copy"><strong>Clearing an inherited house</strong><span>Handling belongings and preparing the home for sale.</span></span><span class="pg-arrow" aria-hidden="true">→</span></a>
+    </div>
+   </div>
+  </div>
+ </div>
+</section>
+<section class="pg-bottom" aria-labelledby="pg-bottom-title">
+ <div class="pg-bottom-inner">
+  <h2 id="pg-bottom-title">Have a property to sell?</h2>
+  <p>We can review an inherited or probate property in its current condition, with no obligation to proceed.</p>
+  <a href="https://probatehomebuyer.co.uk/free-probate-property-offer/">Request a cash offer <span aria-hidden="true">→</span></a>
+ </div>
+</section>
+</main>
+<footer class="footer">
+ <div class="shell"><div class="footer-main">
+  <div><img class="footer-logo" src="https://probatehomebuyer.co.uk/logo-stage1.webp" alt="Probate Home Buyer" width="163" height="67"><p>Probate Home Buyer is operated by Incor Property Ltd, company number 11774560. We buy property directly; we are not estate agents.</p><p>Registered office: 19–20 Bourne Court, Southend Road, Woodford Green, Essex IG8 8HD.</p></div>
+  <div><h3>Property sellers</h3><a href="https://probatehomebuyer.co.uk/sell-inherited-house/">Sell an inherited house</a><a href="https://probatehomebuyer.co.uk/sell-probate-property-needing-work/">House needing work</a><a href="https://probatehomebuyer.co.uk/areas-we-buy-in/">Areas we buy in</a><a href="https://probatehomebuyer.co.uk/probate-guide/">Probate guide</a><a href="https://probatehomebuyer.co.uk/case-studies/">Recent purchases</a></div>
+  <div><h3>Get in touch</h3><a href="tel:02071128874">0207 112 8874</a><a href="mailto:info@probatehomebuyer.co.uk">info@probatehomebuyer.co.uk</a><a href="https://probatehomebuyer.co.uk/contact/">Contact us</a><a href="https://probatehomebuyer.co.uk/privacy-policy/">Privacy</a><a href="https://probatehomebuyer.co.uk/terms/">Terms</a></div>
+ </div><div class="footer-bottom"><span>© 2026 Probate Home Buyer · An Incor Property Ltd business</span><span>We purchase property directly throughout England.</span></div></div>
+</footer>
+</body>
+</html>
