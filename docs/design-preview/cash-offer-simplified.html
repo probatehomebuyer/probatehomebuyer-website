@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Cash Offer Page — Design Preview | Probate Home Buyer</title>
+<meta name="description" content="Unpublished design for approval; the live enquiry page has not been changed.">
+<link rel="stylesheet" href="https://probatehomebuyer.co.uk/homepage.css?v=20261208-header2">
+<style>
+:root{--navy:#183448;--ink:#243340;--secondary:#5d6d77;--cream:#f8f6f1;--line:#e4e2dc;--gold:#c6a366}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);background:#fff;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}
+.preview-notice{padding:8px 12px;background:#e9edf0;color:#425363;font-size:12px;text-align:center;line-height:1.4}
+.preview-notice strong{color:#233d50}
+.cash-intro{background:#f8f6f1;padding:60px 0 78px}
+.cash-grid{width:min(1120px,calc(100% - 64px));margin:auto;display:grid;grid-template-columns:minmax(0,.88fr) minmax(0,1.12fr);gap:clamp(48px,6.7vw,98px);align-items:start}
+.cash-story{padding-top:23px}
+.cash-eyebrow{font-size:11px;letter-spacing:.14em;font-weight:800;color:#94713a;text-transform:uppercase;margin:0 0 19px}
+.cash-story h1{max-width:540px;font:500 clamp(40px,4vw,56px)/1.12 Georgia,"Times New Roman",serif;color:#102a3d;letter-spacing:-.035em;margin:0 0 20px}
+.cash-lead{max-width:475px;color:#536673;font-size:16px;line-height:1.7;margin:0 0 23px}
+.cash-trust{margin:0 0 32px;padding:0;list-style:none;display:grid;gap:11px}
+.cash-trust li{display:flex;gap:10px;align-items:center;font-size:13px;font-weight:650;color:#405769}
+.cash-trust li:before{content:"✓";color:#48684e;background:#e5eee7;border:1px solid #d7e2d9;border-radius:50%;width:22px;height:22px;display:grid;place-items:center;flex:0 0 22px;font-size:12px}
+.cash-photo{margin:0}
+.cash-photo img{display:block;width:100%;height:230px;object-fit:cover;object-position:center 50%;border-radius:5px}
+.cash-photo figcaption{color:#667781;margin-top:11px;font-size:12px;line-height:1.45}
+.cash-photo figcaption a{color:#183448;font-weight:700;text-decoration:underline;text-decoration-color:#c6a366;text-underline-offset:3px}
+.cash-form-card{background:#fff;border:1px solid #e5e1d9;border-radius:7px;box-shadow:0 14px 34px rgba(15,40,53,.06);padding:33px 36px 35px;min-width:0}
+.cash-form-card .overline{display:block;color:#99783e;font-size:11px;letter-spacing:.12em;text-transform:uppercase;font-weight:800;margin-bottom:9px}
+.cash-form-card h2{font:500 32px/1.2 Georgia,"Times New Roman",serif;color:#102a3d;letter-spacing:-.02em;margin:0 0 9px}
+.cash-form-card .intro{font-size:14px;color:#62717b;margin:0 0 25px;line-height:1.55}
+.cash-fields{display:grid;grid-template-columns:1fr 1fr;gap:18px 16px}
+.cash-field{display:flex;flex-direction:column;gap:7px;min-width:0}
+.cash-field.full{grid-column:1/-1}
+.cash-field label,.cash-field .field-label{display:block;font-size:13px;font-weight:700;color:#253b4d}
+.cash-field input,.cash-field select,.cash-field textarea{display:block;width:100%;min-width:0;border:1px solid #cdd4d5;border-radius:4px;background:#fff;min-height:50px;padding:12px 13px;color:#183448;font:400 16px/1.4 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;box-shadow:none}
+.cash-field input::placeholder,.cash-field textarea::placeholder{color:#8b969b;opacity:1}
+.cash-field textarea{min-height:90px;resize:vertical}
+.cash-field input:focus,.cash-field textarea:focus,.cash-field select:focus{outline:2px solid #d6ae6c;outline-offset:1px;border-color:#ab8b58}
+.cash-extras{margin:20px 0 15px;border-top:1px solid #e6e3de;padding-top:16px}
+.cash-extras summary{display:flex;justify-content:space-between;align-items:center;cursor:pointer;list-style:none;font-size:13px;font-weight:700;color:#183448;min-height:34px}
+.cash-extras summary::-webkit-details-marker{display:none}
+.cash-extras summary::after{content:"+";font-size:22px;font-weight:350}
+.cash-extras[open] summary::after{content:"−"}
+.cash-extras .extra-inner{display:grid;gap:15px;padding:15px 0 3px}
+.cash-consent{display:flex;align-items:flex-start;gap:10px;margin:18px 0;font-size:12px;line-height:1.55;color:#64747d}
+.cash-consent input{width:17px;height:17px;flex:0 0 17px;margin:2px 0 0;accent-color:#183448}
+.cash-consent a,.cash-call a,.next a{color:#183448;text-decoration:underline;text-decoration-color:#c6a366;text-underline-offset:3px}
+.cash-submit{display:flex;width:100%;min-height:55px;justify-content:center;align-items:center;gap:10px;background:#183448;border:1px solid #183448;border-radius:4px;color:#fff;font:750 15px/1.2 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;cursor:pointer}
+.cash-submit:hover{background:#294c65}
+.cash-small{margin:10px 0 0;font-size:11px;color:#7a878f;text-align:center;line-height:1.5}
+.cash-after{padding:70px 0 76px;background:#fff}
+.cash-after .shell{width:min(1120px,calc(100% - 64px))}
+.cash-after .next-title{font:500 37px/1.2 Georgia,"Times New Roman",serif;color:#102a3d;letter-spacing:-.03em;margin:0 0 27px}
+.next-grid{display:grid;grid-template-columns:1fr 1fr;gap:52px}
+.next{border-top:1px solid #dfddd6;padding:21px 0 0}
+.next .number{display:block;color:#a78d5d;font:500 26px/1.2 Georgia,"Times New Roman",serif;margin-bottom:11px}
+.next h3{font-size:18px;color:#183448;line-height:1.3;margin:0 0 8px}
+.next p{max-width:425px;font-size:14px;color:#63737d;margin:0;line-height:1.65}
+.cash-call{padding:26px 20px;background:#f3f1eb;text-align:center;color:#405464;font-size:14px}
+.cash-call a{font-weight:750}
+@media(max-width:900px){
+.cash-grid{width:min(100% - 42px,720px);grid-template-columns:1fr;gap:27px}
+.cash-intro{padding:36px 0 52px}
+.cash-story{padding-top:0}
+.cash-story h1{max-width:620px;font-size:clamp(38px,7.8vw,48px)}
+.cash-trust{display:flex;flex-wrap:wrap;gap:9px 20px;margin-bottom:0}
+.cash-photo{display:none}
+.cash-after .shell{width:min(100% - 42px,720px)}
+}
+@media(max-width:640px){
+.cash-grid{width:calc(100% - 36px);gap:23px}
+.cash-intro{padding:30px 0 42px}
+.cash-story h1{font-size:clamp(35px,9vw,43px);margin-bottom:13px}
+.cash-lead{font-size:15px;line-height:1.55;margin-bottom:18px}
+.cash-trust{display:grid;gap:8px}
+.cash-form-card{padding:24px 18px 25px}
+.cash-form-card h2{font-size:28px}
+.cash-form-card .intro{margin-bottom:19px}
+.cash-fields{grid-template-columns:1fr;gap:15px}
+.cash-field.full{grid-column:auto}
+.cash-after{padding:47px 0 50px}
+.cash-after .shell{width:calc(100% - 36px)}
+.cash-after .next-title{font-size:32px;margin-bottom:22px}
+.next-grid{grid-template-columns:1fr;gap:22px}
+.cash-call{font-size:13px;line-height:1.6}
+}
+</style>
+</head>
+<body>
+<div class="preview-notice"><strong>DESIGN PREVIEW · not live</strong> — enquiry submissions are disabled in this version.</div>
+<header class="site-header">
+  <div class="shell header-inner">
+    <a class="brand" href="/" aria-label="Probate Home Buyer home"><img src="https://probatehomebuyer.co.uk/logo-stage1.webp" alt="Probate Home Buyer logo" width="188" height="77"></a>
+    <nav class="nav" aria-label="Main navigation">
+      <a href="https://probatehomebuyer.co.uk/sell-inherited-house/">Sell inherited house</a>
+      <a href="https://probatehomebuyer.co.uk/sell-probate-property-needing-work/">Property needs work</a>
+      <a href="https://probatehomebuyer.co.uk/areas-we-buy-in/">Areas we buy</a>
+      <a href="https://probatehomebuyer.co.uk/case-studies/">Recent purchases</a>
+      <details class="nav-more">
+        <summary>Guides <span aria-hidden="true">⌄</span></summary>
+        <div class="more-links">
+          <a href="https://probatehomebuyer.co.uk/probate-guide/">Probate guide</a>
+          <a href="https://probatehomebuyer.co.uk/probate-faqs/">Probate FAQs</a>
+          <a href="https://probatehomebuyer.co.uk/blog/">Articles &amp; advice</a>
+          <a href="https://probatehomebuyer.co.uk/sell-house-fast-cash-buyer/">Sell a house fast</a>
+        </div>
+      </details>
+      <a href="https://probatehomebuyer.co.uk/contact/">Contact</a>
+    </nav>
+    <div class="header-cta"><a class="header-call" href="tel:02071128874">0207 112 8874</a><a class="small-button" href="#offer-form">Get a cash offer</a></div>
+    <div class="mobile-tools"><a href="tel:02071128874" aria-label="Call Probate Home Buyer">Call</a>
+      <details class="mobile-nav"><summary>Menu</summary>
+        <nav aria-label="Mobile navigation">
+          <a class="mobile-menu-cta" href="#offer-form">Get a cash offer</a>
+          <a href="/">Home</a>
+          <a href="https://probatehomebuyer.co.uk/sell-inherited-house/">Sell inherited house</a>
+          <a href="https://probatehomebuyer.co.uk/sell-probate-property-needing-work/">Property needs work</a>
+          <a href="https://probatehomebuyer.co.uk/areas-we-buy-in/">Areas we buy</a>
+          <a href="https://probatehomebuyer.co.uk/probate-guide/">Probate guide</a>
+          <a href="https://probatehomebuyer.co.uk/probate-faqs/">Probate FAQs</a>
+          <a href="https://probatehomebuyer.co.uk/blog/">Articles &amp; advice</a>
+          <a href="https://probatehomebuyer.co.uk/case-studies/">Recent purchases</a>
+          <a href="https://probatehomebuyer.co.uk/contact/">Contact</a>
+          <a href="https://probatehomebuyer.co.uk/#how">How it works</a>
+          <a class="mobile-menu-call" href="tel:02071128874">Call 0207 112 8874</a>
+        </nav>
+      </details>
+    </div>
+  </div>
+</header>
+<main class="cash-page">
+<section class="cash-intro" aria-labelledby="cash-title">
+<div class="cash-grid">
+<div class="cash-story">
+<p class="cash-eyebrow">Confidential property enquiry</p>
+<h1 id="cash-title">Get a cash offer for an inherited property.</h1>
+<p class="cash-lead">We buy probate and inherited homes directly, including flats and properties needing work. Tell us where the property is and how to reach you.</p>
+<ul class="cash-trust"><li>No estate agent fees</li><li>Properties considered as they are</li><li>No obligation to sell</li></ul>
+<figure class="cash-photo">
+<img src="https://probatehomebuyer.co.uk/images/transactions/farley-villas-chertsey.webp" alt="An inherited property purchased on Farley Villas, Chertsey" width="787" height="609">
+<figcaption>A home we've purchased in Chertsey. <a href="https://probatehomebuyer.co.uk/case-studies/">See completed purchases</a></figcaption>
+</figure>
+</div>
+<div class="cash-form-card" id="offer-form">
+<span class="overline">Property details</span>
+<h2>Tell us about the property</h2>
+<p class="intro">Just a few details to get started.</p>
+<form id="preview-cash-form" aria-label="Design preview of cash offer form">
+<div class="cash-fields">
+<div class="cash-field full"><label for="cash-postcode">Property postcode or address</label><input id="cash-postcode" name="address" type="text" placeholder="e.g. NW4 1AA" autocomplete="street-address"></div>
+<div class="cash-field full"><label for="cash-name">Your name</label><input id="cash-name" name="name" type="text" placeholder="Your name" autocomplete="name"></div>
+<div class="cash-field"><label for="cash-phone">Phone number</label><input id="cash-phone" name="phone" type="tel" placeholder="Phone number" autocomplete="tel"></div>
+<div class="cash-field"><label for="cash-email">Email address</label><input id="cash-email" name="email" type="email" placeholder="Email address" autocomplete="email"></div>
+</div>
+<details class="cash-extras"><summary>Probate status or other details (optional)</summary>
+<div class="extra-inner">
+<div class="cash-field"><label for="cash-status">Probate status</label><select id="cash-status" name="status"><option value="">Select if known</option><option>Not yet applied for</option><option>Application in progress</option><option>Grant received</option><option>Not sure</option></select></div>
+<div class="cash-field"><label for="cash-message">Anything we should know?</label><textarea id="cash-message" name="message" placeholder="For example, condition or preferred timescale"></textarea></div>
+</div></details>
+<label class="cash-consent"><input type="checkbox" name="gdpr_consent"><span>I agree to be contacted about this enquiry. <a href="https://probatehomebuyer.co.uk/privacy-policy/">Privacy policy</a>.</span></label>
+<button class="cash-submit" type="button" aria-describedby="preview-form-note">Request my cash offer <span aria-hidden="true">→</span></button>
+<p class="cash-small" id="preview-form-note">Design preview only — this button does not submit information.</p>
+</form>
+</div>
+</div>
+</section>
+<section class="cash-after" aria-labelledby="next-title">
+<div class="shell">
+<h2 class="next-title" id="next-title">What happens next?</h2>
+<div class="next-grid">
+<div class="next"><span class="number">01</span><h3>We review the property</h3><p>We look at the location, condition and probate position to see whether a direct purchase could work.</p></div>
+<div class="next"><span class="number">02</span><h3>We get in touch</h3><p>We'll explain the options and any next steps. There's no obligation to accept an offer.</p></div>
+</div></div></section>
+<div class="cash-call">Prefer to speak to us? <a href="tel:02071128874">Call 0207 112 8874</a>.</div>
+</main>
+<footer class="footer">
+ <div class="shell"><div class="footer-main">
+  <div><img class="footer-logo" src="https://probatehomebuyer.co.uk/logo-stage1.webp" alt="Probate Home Buyer" width="163" height="67"><p>Probate Home Buyer is operated by Incor Property Ltd, company number 11774560. We buy property directly; we are not estate agents.</p><p>Registered office: 19–20 Bourne Court, Southend Road, Woodford Green, Essex IG8 8HD.</p></div>
+  <div><h3>Property sellers</h3><a href="https://probatehomebuyer.co.uk/sell-inherited-house/">Sell an inherited house</a><a href="https://probatehomebuyer.co.uk/sell-probate-property-needing-work/">House needing work</a><a href="https://probatehomebuyer.co.uk/areas-we-buy-in/">Areas we buy in</a><a href="https://probatehomebuyer.co.uk/probate-guide/">Probate guide</a><a href="https://probatehomebuyer.co.uk/case-studies/">Recent purchases</a></div>
+  <div><h3>Get in touch</h3><a href="tel:02071128874">0207 112 8874</a><a href="mailto:info@probatehomebuyer.co.uk">info@probatehomebuyer.co.uk</a><a href="https://probatehomebuyer.co.uk/contact/">Contact us</a><a href="https://probatehomebuyer.co.uk/privacy-policy/">Privacy</a><a href="https://probatehomebuyer.co.uk/terms/">Terms</a></div>
+ </div><div class="footer-bottom"><span>© 2026 Probate Home Buyer · An Incor Property Ltd business</span><span>We purchase property directly throughout England.</span></div></div>
+</footer>
+<script>
+(function(){
+try {var p=new URLSearchParams(window.location.search).get("postcode");var e=document.getElementById("cash-postcode");if(p&&e)e.value=p;}catch(e){}
+})();
+</script>
+</body>
+</html>
