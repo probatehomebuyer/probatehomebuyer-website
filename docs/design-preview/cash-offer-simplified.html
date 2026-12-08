@@ -6,93 +6,269 @@
 <meta name="robots" content="noindex,nofollow">
 <title>Cash Offer Page — Design Preview | Probate Home Buyer</title>
 <meta name="description" content="Unpublished design for approval; the live enquiry page has not been changed.">
-<link rel="stylesheet" href="https://probatehomebuyer.co.uk/homepage.css?v=20261208-header2">
+
 <style>
-:root{--navy:#183448;--ink:#243340;--secondary:#5d6d77;--cream:#f8f6f1;--line:#e4e2dc;--gold:#c6a366}
-*{box-sizing:border-box}
-body{margin:0;color:var(--ink);background:#fff;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}
-.preview-notice{padding:8px 12px;background:#e9edf0;color:#425363;font-size:12px;text-align:center;line-height:1.4}
-.preview-notice strong{color:#233d50}
-.cash-intro{background:#f8f6f1;padding:60px 0 78px}
-.cash-grid{width:min(1120px,calc(100% - 64px));margin:auto;display:grid;grid-template-columns:minmax(0,.88fr) minmax(0,1.12fr);gap:clamp(48px,6.7vw,98px);align-items:start}
-.cash-story{padding-top:23px}
-.cash-eyebrow{font-size:11px;letter-spacing:.14em;font-weight:800;color:#94713a;text-transform:uppercase;margin:0 0 19px}
-.cash-story h1{max-width:540px;font:500 clamp(40px,4vw,56px)/1.12 Georgia,"Times New Roman",serif;color:#102a3d;letter-spacing:-.035em;margin:0 0 20px}
-.cash-lead{max-width:475px;color:#536673;font-size:16px;line-height:1.7;margin:0 0 23px}
-.cash-trust{margin:0 0 32px;padding:0;list-style:none;display:grid;gap:11px}
-.cash-trust li{display:flex;gap:10px;align-items:center;font-size:13px;font-weight:650;color:#405769}
-.cash-trust li:before{content:"✓";color:#48684e;background:#e5eee7;border:1px solid #d7e2d9;border-radius:50%;width:22px;height:22px;display:grid;place-items:center;flex:0 0 22px;font-size:12px}
-.cash-photo{margin:0}
-.cash-photo img{display:block;width:100%;height:230px;object-fit:cover;object-position:center 50%;border-radius:5px}
-.cash-photo figcaption{color:#667781;margin-top:11px;font-size:12px;line-height:1.45}
-.cash-photo figcaption a{color:#183448;font-weight:700;text-decoration:underline;text-decoration-color:#c6a366;text-underline-offset:3px}
-.cash-form-card{background:#fff;border:1px solid #e5e1d9;border-radius:7px;box-shadow:0 14px 34px rgba(15,40,53,.06);padding:33px 36px 35px;min-width:0}
-.cash-form-card .overline{display:block;color:#99783e;font-size:11px;letter-spacing:.12em;text-transform:uppercase;font-weight:800;margin-bottom:9px}
-.cash-form-card h2{font:500 32px/1.2 Georgia,"Times New Roman",serif;color:#102a3d;letter-spacing:-.02em;margin:0 0 9px}
-.cash-form-card .intro{font-size:14px;color:#62717b;margin:0 0 25px;line-height:1.55}
-.cash-fields{display:grid;grid-template-columns:1fr 1fr;gap:18px 16px}
-.cash-field{display:flex;flex-direction:column;gap:7px;min-width:0}
-.cash-field.full{grid-column:1/-1}
-.cash-field label,.cash-field .field-label{display:block;font-size:13px;font-weight:700;color:#253b4d}
-.cash-field input,.cash-field select,.cash-field textarea{display:block;width:100%;min-width:0;border:1px solid #cdd4d5;border-radius:4px;background:#fff;min-height:50px;padding:12px 13px;color:#183448;font:400 16px/1.4 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;box-shadow:none}
-.cash-field input::placeholder,.cash-field textarea::placeholder{color:#8b969b;opacity:1}
-.cash-field textarea{min-height:90px;resize:vertical}
-.cash-field input:focus,.cash-field textarea:focus,.cash-field select:focus{outline:2px solid #d6ae6c;outline-offset:1px;border-color:#ab8b58}
-.cash-extras{margin:20px 0 15px;border-top:1px solid #e6e3de;padding-top:16px}
-.cash-extras summary{display:flex;justify-content:space-between;align-items:center;cursor:pointer;list-style:none;font-size:13px;font-weight:700;color:#183448;min-height:34px}
-.cash-extras summary::-webkit-details-marker{display:none}
-.cash-extras summary::after{content:"+";font-size:22px;font-weight:350}
-.cash-extras[open] summary::after{content:"−"}
-.cash-extras .extra-inner{display:grid;gap:15px;padding:15px 0 3px}
-.cash-consent{display:flex;align-items:flex-start;gap:10px;margin:18px 0;font-size:12px;line-height:1.55;color:#64747d}
-.cash-consent input{width:17px;height:17px;flex:0 0 17px;margin:2px 0 0;accent-color:#183448}
-.cash-consent a,.cash-call a,.next a{color:#183448;text-decoration:underline;text-decoration-color:#c6a366;text-underline-offset:3px}
-.cash-submit{display:flex;width:100%;min-height:55px;justify-content:center;align-items:center;gap:10px;background:#183448;border:1px solid #183448;border-radius:4px;color:#fff;font:750 15px/1.2 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;cursor:pointer}
-.cash-submit:hover{background:#294c65}
-.cash-small{margin:10px 0 0;font-size:11px;color:#7a878f;text-align:center;line-height:1.5}
-.cash-after{padding:70px 0 76px;background:#fff}
-.cash-after .shell{width:min(1120px,calc(100% - 64px))}
-.cash-after .next-title{font:500 37px/1.2 Georgia,"Times New Roman",serif;color:#102a3d;letter-spacing:-.03em;margin:0 0 27px}
-.next-grid{display:grid;grid-template-columns:1fr 1fr;gap:52px}
-.next{border-top:1px solid #dfddd6;padding:21px 0 0}
-.next .number{display:block;color:#a78d5d;font:500 26px/1.2 Georgia,"Times New Roman",serif;margin-bottom:11px}
-.next h3{font-size:18px;color:#183448;line-height:1.3;margin:0 0 8px}
-.next p{max-width:425px;font-size:14px;color:#63737d;margin:0;line-height:1.65}
-.cash-call{padding:26px 20px;background:#f3f1eb;text-align:center;color:#405464;font-size:14px}
-.cash-call a{font-weight:750}
+/* Approved natural Probate Home Buyer homepage 2026-12-08. Scoped by inclusion on index.html only. */
+:root{--navy:#183448;--navy-deep:#102a3d;--ink:#243340;--muted:#65717a;--cream:#f8f6f1;--warm:#f1ede4;--line:#e4e2dc;--gold:#c6a366;--white:#fff;--radius:6px}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:128px}
+body{margin:0;background:#fff;color:var(--ink);font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}
+a{color:inherit} a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #b98a36;outline-offset:3px}
+img{display:block;max-width:100%} .shell{width:min(1160px,calc(100% - 64px));margin-inline:auto}
+.preview-bar{padding:7px 20px;background:#e6e9eb;text-align:center;font-size:12px;letter-spacing:.025em;color:#394c59}
+.preview-bar a{font-weight:750;text-decoration:underline}
+.site-header{position:sticky;top:0;z-index:20;border-bottom:1px solid var(--line);background:rgba(255,255,255,.98)}
+.header-inner{min-height:100px;padding:13px 0;display:flex;align-items:center;gap:16px}
+.brand{flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;max-width:110px;text-decoration:none}.brand img{display:block;width:100px;height:72px;object-fit:contain}
+.nav{display:flex;gap:13px;align-items:center;margin-left:auto;min-width:0}
+.nav a,.nav-more summary{font-size:12px;font-weight:650;text-decoration:none;color:#344654;white-space:nowrap}
+.nav a:hover,.nav-more summary:hover{color:#a67931}
+.nav-more{position:relative;flex:0 0 auto}
+.nav-more summary{display:flex;align-items:center;gap:5px;cursor:pointer;list-style:none}
+.nav-more summary::-webkit-details-marker{display:none}
+.nav-more summary span{font-size:15px;line-height:1;color:#8c774f}
+.nav-more summary:focus-visible,.mobile-nav summary:focus-visible{outline:3px solid #b98a36;outline-offset:4px}
+.nav-more .more-links{position:absolute;z-index:40;right:0;top:calc(100% + 18px);display:flex;flex-direction:column;gap:0;min-width:200px;padding:8px;border:1px solid #e3e1db;border-radius:5px;background:#fff;box-shadow:0 12px 28px rgba(21,46,62,.14)}
+.nav-more .more-links a{display:block;min-height:42px;padding:10px 12px;border-radius:4px;line-height:1.35;white-space:normal;font-size:13px}
+.nav-more .more-links a:hover{background:#f8f6f1}
+.header-cta{display:flex;align-items:center;gap:16px}.header-call{font-size:13px;font-weight:750;text-decoration:none;white-space:nowrap}
+.button,.small-button{display:inline-flex;align-items:center;justify-content:center;gap:12px;background:var(--navy);color:#fff;text-decoration:none;border:1px solid var(--navy);border-radius:4px;cursor:pointer;transition:background .2s ease;font-weight:750}
+.button:hover,.small-button:hover{background:#274d65}.small-button{min-height:43px;padding:0 17px;font-size:13px}
+.mobile-tools{display:none}.mobile-tools a{display:flex;align-items:center;justify-content:center;text-decoration:none;min-width:39px;min-height:39px;font-weight:750;color:var(--navy)}
+.mobile-nav{display:none}
+.hero{background:var(--cream);overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1.03fr) minmax(0,.97fr);align-items:center;gap:44px;width:min(1160px,calc(100% - 64px));min-height:0;margin:0 auto;padding:56px 0 64px}
+.hero-copy{min-width:0;padding:0;display:flex;flex-direction:column;justify-content:center}
+.eyebrow{margin:0 0 17px;color:#976f37;font-size:11px;font-weight:800;letter-spacing:.15em;text-transform:uppercase}
+h1,h2,h3{margin-top:0;color:var(--navy-deep)}
+h1,h2{font-family:Georgia,"Times New Roman",serif;font-weight:500;letter-spacing:-.035em}
+h1{max-width:630px;margin:0 0 20px;font-size:clamp(42px,4.3vw,64px);line-height:1.1}
+.hero-lead{max-width:490px;margin:0 0 26px;font-size:17px;line-height:1.64;color:#485964}
+.estimate{width:min(100%,535px)}
+.estimate label{display:block;margin-bottom:9px;color:#253b4d;font-size:13px;font-weight:750}
+.estimate-row{display:flex;align-items:stretch;gap:8px}
+.estimate input{min-width:0;flex:1;min-height:56px;padding:0 17px;border:1px solid #cfd5d6;border-radius:4px;background:#fff;color:#1a3143;font:inherit;font-size:16px}
+.estimate button{min-width:205px;min-height:56px;padding:11px 18px;border:1px solid var(--navy);border-radius:4px;background:var(--navy);color:#fff;cursor:pointer;font:inherit;font-size:14px;line-height:1.25;font-weight:750}
+.estimate button:hover{background:#244b64}
+.assurances{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:20px 0 0;padding:16px 0 0;border-top:1px solid #e5e1d8;list-style:none;color:#475965;font-size:12px}
+.assurances li{display:flex;align-items:flex-start;gap:9px;line-height:1.4;font-weight:650}
+.assurances li:before{content:"✓";display:grid;place-items:center;flex:0 0 22px;width:22px;height:22px;border:1px solid #d8e2d9;border-radius:50%;background:#edf3ed;color:#42634c;font-size:12px;font-weight:800;line-height:1}
+.hero-visual{position:relative;width:100%;height:450px;min-height:0;background:#e2dcd1;overflow:hidden;border-radius:5px}
+.hero-visual img{display:block;width:100%;height:100%;object-fit:cover;object-position:center 53%;filter:saturate(.9) contrast(.98)}
+.hero-reviews{margin:16px 0 0;font-size:13px;line-height:1.5}.hero-reviews a{color:var(--navy);font-weight:700;text-decoration:underline;text-decoration-color:var(--gold);text-underline-offset:4px}.hero-reviews a:hover{color:#855e2d}
+section.content-section{padding:85px 0}
+.section-heading{display:flex;align-items:end;justify-content:space-between;gap:26px;margin-bottom:33px}
+.section-heading h2{margin:0;font-size:clamp(33px,3.1vw,47px);line-height:1.2}
+.section-heading p{margin:10px 0 0;max-width:660px;color:var(--muted);font-size:15px}
+.text-link{color:var(--navy);font-size:13px;text-decoration:none;border-bottom:1px solid var(--gold);padding-bottom:3px;font-weight:750;white-space:nowrap}
+.text-link:hover{color:#8f6b32}
+.purchases{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:21px;align-items:stretch}
+.purchase{display:flex;flex-direction:column;min-width:0;border:1px solid var(--line);background:#fff}
+.purchase-photo{position:relative;display:block;width:100%;height:238px;flex:0 0 auto;overflow:hidden;background:#e7e4dd}
+.purchase-photo img{position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:cover;object-position:center center}
+.purchase-body{flex:1;padding:22px 23px 24px}
+.purchase-label{color:#8b724d;font-size:10px;font-weight:800;letter-spacing:.12em;text-transform:uppercase}
+.purchase h3{margin:8px 0 6px;font-size:19px;font-weight:700;letter-spacing:-.02em}
+.purchase p{margin:0;color:#66747d;font-size:13px;line-height:1.6}
+.approach{background:var(--cream)}
+.approach-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:80px;align-items:start}
+.approach-copy h2{font-size:clamp(34px,3.1vw,46px);line-height:1.16;margin:0 0 19px}
+.approach-copy p:not(.eyebrow){max-width:390px;color:var(--muted);font-size:15px}
+.approach-copy a{display:inline-block;margin-top:13px}
+.step{display:grid;grid-template-columns:56px 1fr;gap:26px;padding:24px 0;border-top:1px solid #d9d6ce}
+.step:last-child{border-bottom:1px solid #d9d6ce}
+.number{font:500 31px/1.2 Georgia,"Times New Roman",serif;color:#ad8e5b}
+.step h3{font-size:20px;margin:0 0 5px}.step p{font-size:14px;color:var(--muted);max-width:470px;margin:0;line-height:1.6}
+.help-grid{display:grid;grid-template-columns:1fr 1fr;gap:67px;align-items:center}
+.help-image{width:100%;height:430px;object-fit:cover;filter:saturate(.87)}
+.help-copy h2{font-size:clamp(33px,3vw,45px);line-height:1.2;margin:0 0 18px}
+.help-copy p:not(.eyebrow){color:var(--muted);max-width:500px;margin:0 0 20px;font-size:15px}
+.help-copy ul{margin:0 0 28px;padding:0;list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:28px;row-gap:0;font-size:14px}
+.help-copy li{position:relative;padding:16px 4px 16px 24px;border-bottom:1px solid var(--line);line-height:1.5}
+.help-copy li:before{content:"";position:absolute;top:24px;left:0;width:8px;height:8px;border-radius:50%;background:#b79b69}
+.minor-links{display:flex;gap:21px;flex-wrap:wrap}
+.faq{background:#f7f8f7}
+.faq h2{font-size:clamp(32px,3vw,44px);margin-bottom:30px}
+.faq-items{max-width:870px}
+.faq-items details{border-top:1px solid #dbdeda;padding:17px 0}
+.faq-items details:last-child{border-bottom:1px solid #dbdeda}
+.faq-items summary{cursor:pointer;display:flex;align-items:center;justify-content:space-between;font-weight:700;color:var(--navy);list-style:none}
+.faq-items summary::-webkit-details-marker{display:none}
+.faq-items summary:after{content:"+";font-size:24px;font-weight:350;color:#7a8a92}
+.faq-items details[open] summary:after{content:"−"}
+.faq-items p{font-size:14px;line-height:1.7;color:var(--muted);margin:8px 36px 0 0}
+.final{padding:66px 0;background:var(--navy-deep);color:#fff}
+.final-grid{display:flex;align-items:center;justify-content:space-between;gap:28px}
+.final h2{font:500 clamp(31px,3vw,44px)/1.2 Georgia,"Times New Roman",serif;letter-spacing:-.03em;color:#fff;margin:0 0 12px}
+.final p{margin:0;color:#d3dce0;font-size:15px}.final .button{background:#fff;color:var(--navy-deep);border-color:#fff;padding:16px 26px;white-space:nowrap}
+.footer{background:#f3f1eb;padding:48px 0 35px}
+.footer-main{display:grid;grid-template-columns:1.55fr 1fr 1fr;gap:60px}
+.footer-logo{width:163px;height:auto;max-height:80px;object-fit:contain;object-position:left center}
+.footer p,.footer a{color:#586771;font-size:12.5px;line-height:1.7}
+.footer h3{margin:0 0 13px;font-size:13px}
+.footer a{display:block;margin:8px 0;text-decoration:none}
+.footer a:hover{text-decoration:underline}
+.footer-bottom{display:flex;justify-content:space-between;gap:20px;border-top:1px solid #dcd9d1;margin-top:33px;padding-top:19px;color:#64707a;font-size:11.5px}
+@media(max-width:1300px){.header-call{display:none}}
+@media(max-width:1150px){
+ .header-inner{gap:12px}.nav{gap:9px}.nav a,.nav-more summary{font-size:11.5px}
+ .hero-copy{padding-left:0;padding-right:0}
+ h1{font-size:clamp(40px,4.5vw,58px)}
+}
+@media(max-width:1080px){
+ .nav,.header-cta{display:none}
+ .mobile-tools{display:flex;align-items:center;gap:8px;margin-left:auto}
+ .mobile-nav{display:block;position:relative}
+ .mobile-nav summary{display:flex;align-items:center;justify-content:center;gap:7px;min-height:43px;padding:8px 12px;border:1px solid #e0e3e2;border-radius:4px;background:#fff;cursor:pointer;font-size:13px;font-weight:700;list-style:none;color:var(--navy)}
+ .mobile-nav summary::-webkit-details-marker{display:none}
+ .mobile-nav summary:before{content:"☰";font-size:18px;font-weight:400}
+ .mobile-nav nav{position:absolute;right:0;top:calc(100% + 7px);z-index:60;width:min(315px,calc(100vw - 36px));max-height:min(70dvh,570px);overflow-y:auto;overscroll-behavior:contain;display:flex;flex-direction:column;gap:0;padding:9px;background:#fff;border:1px solid #e2e5e5;border-radius:5px;box-shadow:0 14px 32px rgba(20,48,67,.16)}
+ .mobile-nav nav a{display:block;padding:11px 13px;border-radius:4px;text-decoration:none;font-size:14px;line-height:1.35;color:#263e4f}
+ .mobile-nav nav a:hover{background:#f7f5ef}
+ .mobile-nav nav .mobile-menu-cta{margin:1px 0 8px;background:var(--navy);color:#fff;text-align:center;font-weight:750}
+ .mobile-nav nav .mobile-menu-cta:hover{background:#244b64}
+ .mobile-nav nav .mobile-menu-call{margin-top:8px;padding-top:14px;border-top:1px solid #e6e4de;color:var(--navy);font-weight:750}
+}
 @media(max-width:900px){
-.cash-grid{width:min(100% - 42px,720px);grid-template-columns:1fr;gap:27px}
-.cash-intro{padding:36px 0 52px}
-.cash-story{padding-top:0}
-.cash-story h1{max-width:620px;font-size:clamp(38px,7.8vw,48px)}
-.cash-trust{display:flex;flex-wrap:wrap;gap:9px 20px;margin-bottom:0}
-.cash-photo{display:none}
-.cash-after .shell{width:min(100% - 42px,720px)}
+ .shell{width:min(100% - 42px,720px)}
+ html{scroll-padding-top:109px}
+ .header-inner{min-height:85px;padding:10px 0;justify-content:space-between}
+ .brand{max-width:92px}.brand img{width:90px;height:64px}
+ .nav,.header-cta{display:none}.mobile-tools{display:flex;align-items:center;gap:8px;margin-left:auto}
+ .hero-grid{grid-template-columns:minmax(0,1fr);width:min(100% - 42px,720px);min-height:0;gap:25px;padding:40px 0 49px}.hero-copy{padding:0;max-width:none;margin:0;width:100%}
+ .hero-visual{min-height:0;height:350px}
+ .purchases{gap:14px}
+ .purchase-body{padding:16px 17px}
+ .approach-grid{grid-template-columns:1fr;gap:24px}
+ .help-grid{gap:28px}
+ .help-image{height:360px}
+ .footer-main{gap:32px}
 }
 @media(max-width:640px){
-.cash-grid{width:calc(100% - 36px);gap:23px}
-.cash-intro{padding:30px 0 42px}
-.cash-story h1{font-size:clamp(35px,9vw,43px);margin-bottom:13px}
-.cash-lead{font-size:15px;line-height:1.55;margin-bottom:18px}
-.cash-trust{display:grid;gap:8px}
-.cash-form-card{padding:24px 18px 25px}
-.cash-form-card h2{font-size:28px}
-.cash-form-card .intro{margin-bottom:19px}
-.cash-fields{grid-template-columns:1fr;gap:15px}
-.cash-field.full{grid-column:auto}
-.cash-after{padding:47px 0 50px}
-.cash-after .shell{width:calc(100% - 36px)}
-.cash-after .next-title{font-size:32px;margin-bottom:22px}
-.next-grid{grid-template-columns:1fr;gap:22px}
-.cash-call{font-size:13px;line-height:1.6}
+ .shell{width:calc(100% - 36px)}
+ .preview-bar{font-size:10px;padding:8px 12px}
+ .hero-grid{width:calc(100% - 36px);gap:24px;padding:36px 0 38px}
+ .hero-copy{padding:0}
+ h1{font-size:clamp(39px,9.3vw,49px);line-height:1.09;margin-bottom:14px}
+ .eyebrow{margin-bottom:14px;font-size:10px}
+ .hero-lead{font-size:15px;line-height:1.6;margin-bottom:22px}
+ .estimate-row{display:grid;grid-template-columns:1fr;gap:9px}
+ .estimate input,.estimate button{min-height:52px;width:100%}
+ .assurances{grid-template-columns:1fr 1fr;gap:11px 15px;font-size:11.5px;margin-top:18px;padding-top:15px}
+ .assurances li:last-child{grid-column:1/-1}
+ .assurances li:before{width:20px;height:20px;flex-basis:20px}
+ .hero-visual{height:235px;min-height:0}
+ .hero-reviews{font-size:12px;margin-top:15px}
+ section.content-section{padding:56px 0}
+ .section-heading{display:block;margin-bottom:25px}
+ .section-heading h2{font-size:36px}.section-heading p{font-size:14px}
+ .section-heading .text-link{display:inline-block;margin-top:16px}
+ .purchases{grid-template-columns:1fr;gap:16px}
+ .purchase{display:grid;grid-template-columns:42% minmax(0,58%);height:auto;min-height:176px}
+ .purchase-photo{height:100%;min-height:176px}
+ .purchase-body{padding:16px 13px;min-width:0}
+ .purchase h3{font-size:17px;line-height:1.28}
+ .purchase p{font-size:12px;line-height:1.48}
+ .approach-copy h2,.help-copy h2{font-size:36px}
+ .step{grid-template-columns:43px 1fr;gap:13px;padding:17px 0}
+ .step h3{font-size:17px}.step p{font-size:13px}
+ .help-grid{grid-template-columns:1fr;gap:25px}
+ .help-image{height:260px}
+ .help-copy ul{grid-template-columns:1fr;gap:0}
+ .help-copy li{font-size:13px;padding:13px 4px 13px 22px}
+ .help-copy li:before{top:21px}
+ .faq h2{font-size:35px}.faq-items summary{font-size:14px}
+ .final{padding:49px 0}.final-grid{display:block}.final h2{font-size:36px}
+ .final .button{width:100%;margin-top:22px}
+ .footer{padding:35px 0}
+ .footer-main{grid-template-columns:1fr 1fr;gap:27px}
+ .footer-main>div:first-child{grid-column:1/-1}
+ .footer-bottom{display:block}
 }
+
+/* Existing live-site support retained for the redesign. */
+.whatsapp-chat{position:fixed;right:20px;bottom:22px;z-index:90;display:flex;align-items:center;justify-content:center;width:54px;height:54px;border-radius:50%;background:#25d366;color:white;box-shadow:0 7px 22px rgba(19,62,38,.23);text-decoration:none}
+.whatsapp-chat svg{width:29px;height:29px;display:block}
+.cookie-banner{position:fixed;z-index:1000;left:18px;right:18px;bottom:18px;display:none;align-items:center;gap:20px;justify-content:center;max-width:850px;margin-inline:auto;padding:18px 21px;background:#fff;color:#263e4f;border:1px solid #d9dfdf;box-shadow:0 10px 35px rgba(15,33,45,.19);border-radius:7px}
+.cookie-banner p{margin:0;flex:1;font-size:13px;line-height:1.5}
+.cookie-banner p a{color:#102a3d;text-decoration:underline}
+.cookie-banner button{min-height:42px;padding:9px 19px;background:#183448;color:#fff;font:700 13px/1.3 inherit;font-family:inherit;font-weight:700;border:0;border-radius:4px;cursor:pointer}
+@media(max-width:640px){.whatsapp-chat{right:12px;bottom:12px;width:48px;height:48px}.cookie-banner{left:10px;right:10px;bottom:10px;padding:14px;align-items:stretch;gap:12px;flex-direction:column}.cookie-banner button{width:100%;min-height:43px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.button,.small-button{transition:none}}
+
+/* Header stabilisation: always reserve sufficient space for navigation and CTA.
+   The desktop menu is intentionally shorter, with all guides in its submenu. */
+@media(min-width:1081px){
+  .header-inner{gap:20px}
+  .nav{display:flex;align-items:center;flex:0 1 auto;min-width:0;gap:clamp(10px,1.15vw,19px);margin-left:auto}
+  .nav>a,.nav-more>summary{display:inline-flex;align-items:center;flex:0 0 auto;min-height:44px;font-size:12px;line-height:1.25;white-space:nowrap}
+  .nav-more{flex:0 0 auto;min-width:max-content}
+  .nav-more>summary{gap:6px;cursor:pointer;list-style:none!important;list-style-type:none!important;white-space:nowrap}
+  .nav-more>summary::marker{content:""}
+  .nav-more>summary::-webkit-details-marker{display:none!important}
+  .nav-more .more-links{top:calc(100% + 3px);z-index:60}
+  .header-cta{display:flex;flex:0 0 auto;gap:0;margin-left:4px}
+  .header-call{display:none}
+  .header-cta .small-button{box-sizing:border-box;display:inline-flex;flex:0 0 auto;min-width:153px;min-height:46px;padding:10px 17px;white-space:nowrap;text-align:center;line-height:1.2;font-size:12px;font-weight:750}
+  .hero-grid{width:min(1160px,calc(100% - 64px));margin-inline:auto;grid-template-columns:minmax(0,1.03fr) minmax(0,.97fr);gap:44px}
+  .hero-visual{width:100%;max-width:100%;height:450px}
+}
+@media(min-width:1081px) and (max-width:1210px){
+  .header-inner{gap:12px}
+  .nav{gap:10px}
+  .nav>a,.nav-more>summary{font-size:11.5px}
+  .header-cta .small-button{min-width:144px;padding-inline:12px}
+}
+
+
+*{box-sizing:border-box}
+body{margin:0;color:#243340;background:#fff;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}
+.preview-notice{padding:8px 12px;background:#e9edf0;color:#435564;text-align:center;font-size:12px}
+.request-page{padding:45px 16px 57px;background:#f8f6f1}
+.request-title{max-width:590px;margin:0 auto 26px;text-align:center}
+.request-title .eyebrow{margin:0 0 12px;color:#93713b;font-size:11px;letter-spacing:.14em;font-weight:800;text-transform:uppercase}
+.request-title h1{font:500 clamp(35px,3.8vw,47px)/1.14 Georgia,"Times New Roman",serif;letter-spacing:-.035em;color:#102a3d;margin:0 0 13px}
+.request-title p:last-child{margin:0;color:#5e6f79;font-size:15px;line-height:1.6}
+.request-form{width:min(100%,660px);margin:auto;padding:30px 36px 34px;border:1px solid #e5e1d9;border-radius:6px;background:white;box-shadow:0 8px 25px rgba(24,50,65,.04)}
+.form-header{display:flex;align-items:baseline;justify-content:space-between;gap:12px;padding-bottom:17px;margin-bottom:24px;border-bottom:1px solid #eae6e0}
+.form-header h2{margin:0;color:#102a3d;font:500 26px/1.2 Georgia,"Times New Roman",serif}
+.form-header span{font-size:12px;color:#78858c;white-space:nowrap}
+.field-grid{display:grid;grid-template-columns:1fr 1fr;gap:19px 16px}
+.field{display:flex;flex-direction:column;gap:7px;min-width:0}
+.field.wide{grid-column:1/-1}
+.field label{font-size:13px;font-weight:700;color:#304654}
+.field input,.field select,.field textarea{display:block;width:100%;min-width:0;min-height:51px;background:white;border:1px solid #cad3d5;border-radius:4px;color:#183448;padding:12px 13px;font:400 16px/1.35 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}
+.field textarea{resize:vertical;min-height:90px}
+.field input::placeholder,.field textarea::placeholder{color:#8f9aa0}
+.field input:focus-visible,.field select:focus-visible,.field textarea:focus-visible{outline:2px solid #c6a366;outline-offset:1px}
+.more-fields{margin:23px 0 0;padding:13px 0 0;border-top:1px solid #e8e5de}
+.more-fields summary{display:flex;align-items:center;justify-content:space-between;cursor:pointer;list-style:none;font-size:13px;font-weight:700;color:#304b5d;min-height:35px}
+.more-fields summary::-webkit-details-marker{display:none}
+.more-fields summary:after{content:"+";font-size:21px;font-weight:400;color:#70818a}
+.more-fields[open] summary:after{content:"−"}
+.more-fields .extra{display:grid;gap:15px;padding:14px 0 1px}
+.consent{display:flex;align-items:flex-start;gap:10px;margin:23px 0 18px;font-size:12px;color:#687884;line-height:1.55}
+.consent input{flex:0 0 17px;width:17px;height:17px;margin:2px 0 0;accent-color:#183448}
+.consent a,.contact-line a{color:#183448;text-decoration:underline;text-decoration-color:#c6a366;text-underline-offset:3px}
+.request-button{display:flex;align-items:center;justify-content:center;width:100%;min-height:54px;padding:13px;background:#183448;color:white;border:1px solid #183448;border-radius:4px;font-size:15px;font-weight:750;cursor:not-allowed}
+.preview-note{color:#78848a;text-align:center;font-size:11px;margin:10px 0 0}
+.contact-line{font-size:13px;color:#556b77;margin:17px auto 0;text-align:center}
+.steps{padding:43px 18px 60px;background:white}
+.steps-inner{width:min(100%,900px);margin:auto;display:grid;grid-template-columns:200px 1fr 1fr;gap:25px}
+.steps h2{font:500 27px/1.2 Georgia,"Times New Roman",serif;color:#102a3d;margin:0}
+.steps article{border-top:1px solid #dedbd4;padding-top:15px}
+.steps article h3{font-size:15px;color:#183448;margin:0 0 7px}
+.steps article p{font-size:13px;line-height:1.6;color:#627580;margin:0}
+@media(max-width:850px){.steps-inner{grid-template-columns:1fr 1fr}.steps h2{grid-column:1/-1}}
+@media(max-width:640px){.request-page{padding:32px 14px 40px}.request-title h1{font-size:clamp(33px,8.7vw,41px)}.request-title p:last-child{font-size:14px}.request-form{padding:23px 18px 26px}.form-header{margin-bottom:19px}.form-header h2{font-size:23px}.field-grid{grid-template-columns:1fr;gap:15px}.field.wide{grid-column:auto}.steps-inner{grid-template-columns:1fr}.steps h2{grid-column:auto}.steps{padding:35px 18px 43px}}
+
 </style>
 </head>
 <body>
 <div class="preview-notice"><strong>DESIGN PREVIEW · not live</strong> — enquiry submissions are disabled in this version.</div>
 <header class="site-header">
   <div class="shell header-inner">
-    <a class="brand" href="/" aria-label="Probate Home Buyer home"><img src="https://probatehomebuyer.co.uk/logo-stage1.webp" alt="Probate Home Buyer logo" width="188" height="77"></a>
+    <a class="brand" href="https://probatehomebuyer.co.uk/" aria-label="Probate Home Buyer home"><img src="https://probatehomebuyer.co.uk/logo-stage1.webp" alt="Probate Home Buyer logo" width="188" height="77"></a>
     <nav class="nav" aria-label="Main navigation">
       <a href="https://probatehomebuyer.co.uk/sell-inherited-house/">Sell inherited house</a>
       <a href="https://probatehomebuyer.co.uk/sell-probate-property-needing-work/">Property needs work</a>
@@ -114,7 +290,7 @@ body{margin:0;color:var(--ink);background:#fff;font-family:-apple-system,BlinkMa
       <details class="mobile-nav"><summary>Menu</summary>
         <nav aria-label="Mobile navigation">
           <a class="mobile-menu-cta" href="#offer-form">Get a cash offer</a>
-          <a href="/">Home</a>
+          <a href="https://probatehomebuyer.co.uk/">Home</a>
           <a href="https://probatehomebuyer.co.uk/sell-inherited-house/">Sell inherited house</a>
           <a href="https://probatehomebuyer.co.uk/sell-probate-property-needing-work/">Property needs work</a>
           <a href="https://probatehomebuyer.co.uk/areas-we-buy-in/">Areas we buy</a>
@@ -130,51 +306,27 @@ body{margin:0;color:var(--ink);background:#fff;font-family:-apple-system,BlinkMa
     </div>
   </div>
 </header>
-<main class="cash-page">
-<section class="cash-intro" aria-labelledby="cash-title">
-<div class="cash-grid">
-<div class="cash-story">
-<p class="cash-eyebrow">Confidential property enquiry</p>
-<h1 id="cash-title">Get a cash offer for an inherited property.</h1>
-<p class="cash-lead">We buy probate and inherited homes directly, including flats and properties needing work. Tell us where the property is and how to reach you.</p>
-<ul class="cash-trust"><li>No estate agent fees</li><li>Properties considered as they are</li><li>No obligation to sell</li></ul>
-<figure class="cash-photo">
-<img src="https://probatehomebuyer.co.uk/images/transactions/farley-villas-chertsey.webp" alt="An inherited property purchased on Farley Villas, Chertsey" width="787" height="609">
-<figcaption>A home we've purchased in Chertsey. <a href="https://probatehomebuyer.co.uk/case-studies/">See completed purchases</a></figcaption>
-</figure>
+<main class="request-page" id="offer-form">
+<div class="request-title"><p class="eyebrow">Private property enquiry</p><h1>Tell us about the property.</h1><p>We buy inherited and probate homes directly, including properties needing work. Requesting an offer is free and there's no obligation to sell.</p></div>
+<div class="request-form">
+<div class="form-header"><h2>Request a cash offer</h2><span>Free enquiry</span></div>
+<form aria-label="Cash offer form design preview">
+<div class="field-grid">
+<div class="field wide"><label for="req-address">Property postcode or address</label><input id="req-address" name="address" placeholder="e.g. NW4 1AA" autocomplete="street-address"></div>
+<div class="field wide"><label for="req-name">Your name</label><input id="req-name" name="name" placeholder="Your name" autocomplete="name"></div>
+<div class="field"><label for="req-phone">Phone number</label><input id="req-phone" name="phone" type="tel" placeholder="Best number to reach you" autocomplete="tel"></div>
+<div class="field"><label for="req-email">Email address</label><input id="req-email" name="email" type="email" placeholder="you@example.com" autocomplete="email"></div>
 </div>
-<div class="cash-form-card" id="offer-form">
-<span class="overline">Property details</span>
-<h2>Tell us about the property</h2>
-<p class="intro">Just a few details to get started.</p>
-<form id="preview-cash-form" aria-label="Design preview of cash offer form">
-<div class="cash-fields">
-<div class="cash-field full"><label for="cash-postcode">Property postcode or address</label><input id="cash-postcode" name="address" type="text" placeholder="e.g. NW4 1AA" autocomplete="street-address"></div>
-<div class="cash-field full"><label for="cash-name">Your name</label><input id="cash-name" name="name" type="text" placeholder="Your name" autocomplete="name"></div>
-<div class="cash-field"><label for="cash-phone">Phone number</label><input id="cash-phone" name="phone" type="tel" placeholder="Phone number" autocomplete="tel"></div>
-<div class="cash-field"><label for="cash-email">Email address</label><input id="cash-email" name="email" type="email" placeholder="Email address" autocomplete="email"></div>
-</div>
-<details class="cash-extras"><summary>Probate status or other details (optional)</summary>
-<div class="extra-inner">
-<div class="cash-field"><label for="cash-status">Probate status</label><select id="cash-status" name="status"><option value="">Select if known</option><option>Not yet applied for</option><option>Application in progress</option><option>Grant received</option><option>Not sure</option></select></div>
-<div class="cash-field"><label for="cash-message">Anything we should know?</label><textarea id="cash-message" name="message" placeholder="For example, condition or preferred timescale"></textarea></div>
-</div></details>
-<label class="cash-consent"><input type="checkbox" name="gdpr_consent"><span>I agree to be contacted about this enquiry. <a href="https://probatehomebuyer.co.uk/privacy-policy/">Privacy policy</a>.</span></label>
-<button class="cash-submit" type="button" aria-describedby="preview-form-note">Request my cash offer <span aria-hidden="true">→</span></button>
-<p class="cash-small" id="preview-form-note">Design preview only — this button does not submit information.</p>
-</form>
-</div>
-</div>
-</section>
-<section class="cash-after" aria-labelledby="next-title">
-<div class="shell">
-<h2 class="next-title" id="next-title">What happens next?</h2>
-<div class="next-grid">
-<div class="next"><span class="number">01</span><h3>We review the property</h3><p>We look at the location, condition and probate position to see whether a direct purchase could work.</p></div>
-<div class="next"><span class="number">02</span><h3>We get in touch</h3><p>We'll explain the options and any next steps. There's no obligation to accept an offer.</p></div>
-</div></div></section>
-<div class="cash-call">Prefer to speak to us? <a href="tel:02071128874">Call 0207 112 8874</a>.</div>
+<details class="more-fields"><summary>Probate status or other details (optional)</summary><div class="extra">
+<div class="field"><label for="req-status">Probate status</label><select id="req-status" name="status"><option value="">Select if known</option><option>Not yet applied for</option><option>Application in progress</option><option>Grant received</option><option>Not sure</option></select></div>
+<div class="field"><label for="req-notes">Anything we should know?</label><textarea id="req-notes" name="message" placeholder="Condition, timescale or anything useful"></textarea></div></div></details>
+<label class="consent"><input type="checkbox" name="gdpr_consent"><span>I agree to be contacted about this enquiry. See our <a href="https://probatehomebuyer.co.uk/privacy-policy/">Privacy Policy</a>.</span></label>
+<button class="request-button" type="button" disabled>Request my cash offer →</button>
+<p class="preview-note">Design preview only — this form does not submit information.</p>
+</form></div>
+<p class="contact-line">Prefer to speak? <a href="tel:02071128874">Call 0207 112 8874</a>.</p>
 </main>
+<section class="steps"><div class="steps-inner"><h2>What happens next?</h2><article><h3>01 — We review the property</h3><p>We look at the location, condition and probate position.</p></article><article><h3>02 — We get in touch</h3><p>We'll discuss whether a direct purchase could work and explain the next steps.</p></article></div></section>
 <footer class="footer">
  <div class="shell"><div class="footer-main">
   <div><img class="footer-logo" src="https://probatehomebuyer.co.uk/logo-stage1.webp" alt="Probate Home Buyer" width="163" height="67"><p>Probate Home Buyer is operated by Incor Property Ltd, company number 11774560. We buy property directly; we are not estate agents.</p><p>Registered office: 19–20 Bourne Court, Southend Road, Woodford Green, Essex IG8 8HD.</p></div>
@@ -184,7 +336,7 @@ body{margin:0;color:var(--ink);background:#fff;font-family:-apple-system,BlinkMa
 </footer>
 <script>
 (function(){
-try {var p=new URLSearchParams(window.location.search).get("postcode");var e=document.getElementById("cash-postcode");if(p&&e)e.value=p;}catch(e){}
+try {var p=new URLSearchParams(window.location.search).get("postcode");var e=document.getElementById("req-address");if(p&&e)e.value=p;}catch(e){}
 })();
 </script>
 </body>
