@@ -1,0 +1,43 @@
+/* Simplified cash-offer page — approved conversion-first design. Loaded after homepage.css. */
+*{box-sizing:border-box}
+body{margin:0;color:#243340;background:#fff;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}
+.preview-notice{padding:8px 12px;background:#e9edf0;color:#435564;text-align:center;font-size:12px}
+.request-page{padding:45px 16px 57px;background:#f8f6f1}
+.request-title{max-width:590px;margin:0 auto 26px;text-align:center}
+.request-title .eyebrow{margin:0 0 12px;color:#93713b;font-size:11px;letter-spacing:.14em;font-weight:800;text-transform:uppercase}
+.request-title h1{font:500 clamp(35px,3.8vw,47px)/1.14 Georgia,"Times New Roman",serif;letter-spacing:-.035em;color:#102a3d;margin:0 0 13px}
+.request-title p:last-child{margin:0;color:#5e6f79;font-size:15px;line-height:1.6}
+.request-form{width:min(100%,660px);margin:auto;padding:30px 36px 34px;border:1px solid #e5e1d9;border-radius:6px;background:white;box-shadow:0 8px 25px rgba(24,50,65,.04)}
+.form-header{display:flex;align-items:baseline;justify-content:space-between;gap:12px;padding-bottom:17px;margin-bottom:24px;border-bottom:1px solid #eae6e0}
+.form-header h2{margin:0;color:#102a3d;font:500 26px/1.2 Georgia,"Times New Roman",serif}
+.form-header span{font-size:12px;color:#78858c;white-space:nowrap}
+.field-grid{display:grid;grid-template-columns:1fr 1fr;gap:19px 16px}
+.field{display:flex;flex-direction:column;gap:7px;min-width:0}
+.field.wide{grid-column:1/-1}
+.field label{font-size:13px;font-weight:700;color:#304654}
+.field input,.field select,.field textarea{display:block;width:100%;min-width:0;min-height:51px;background:white;border:1px solid #cad3d5;border-radius:4px;color:#183448;padding:12px 13px;font:400 16px/1.35 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}
+.field textarea{resize:vertical;min-height:90px}
+.field input::placeholder,.field textarea::placeholder{color:#8f9aa0}
+.field input:focus-visible,.field select:focus-visible,.field textarea:focus-visible{outline:2px solid #c6a366;outline-offset:1px}
+.more-fields{margin:23px 0 0;padding:13px 0 0;border-top:1px solid #e8e5de}
+.more-fields summary{display:flex;align-items:center;justify-content:space-between;cursor:pointer;list-style:none;font-size:13px;font-weight:700;color:#304b5d;min-height:35px}
+.more-fields summary::-webkit-details-marker{display:none}
+.more-fields summary:after{content:"+";font-size:21px;font-weight:400;color:#70818a}
+.more-fields[open] summary:after{content:"−"}
+.more-fields .extra{display:grid;gap:15px;padding:14px 0 1px}
+.consent{display:flex;align-items:flex-start;gap:10px;margin:23px 0 18px;font-size:12px;color:#687884;line-height:1.55}
+.consent input{flex:0 0 17px;width:17px;height:17px;margin:2px 0 0;accent-color:#183448}
+.consent a,.contact-line a{color:#183448;text-decoration:underline;text-decoration-color:#c6a366;text-underline-offset:3px}
+.request-button{display:flex;align-items:center;justify-content:center;width:100%;min-height:54px;padding:13px;background:#183448;color:white;border:1px solid #183448;border-radius:4px;font-size:15px;font-weight:750;cursor:pointer}
+.request-button:hover{background:#254b64}
+.request-button:focus-visible{outline:3px solid #b98a36;outline-offset:3px}
+.preview-note{color:#78848a;text-align:center;font-size:11px;margin:10px 0 0}
+.contact-line{font-size:13px;color:#556b77;margin:17px auto 0;text-align:center}
+.steps{padding:43px 18px 60px;background:white}
+.steps-inner{width:min(100%,900px);margin:auto;display:grid;grid-template-columns:200px 1fr 1fr;gap:25px}
+.steps h2{font:500 27px/1.2 Georgia,"Times New Roman",serif;color:#102a3d;margin:0}
+.steps article{border-top:1px solid #dedbd4;padding-top:15px}
+.steps article h3{font-size:15px;color:#183448;margin:0 0 7px}
+.steps article p{font-size:13px;line-height:1.6;color:#627580;margin:0}
+@media(max-width:850px){.steps-inner{grid-template-columns:1fr 1fr}.steps h2{grid-column:1/-1}}
+@media(max-width:640px){.request-page{padding:32px 14px 40px}.request-title h1{font-size:clamp(33px,8.7vw,41px)}.request-title p:last-child{font-size:14px}.request-form{padding:23px 18px 26px}.form-header{margin-bottom:19px}.form-header h2{font-size:23px}.field-grid{grid-template-columns:1fr;gap:15px}.field.wide{grid-column:auto}.steps-inner{grid-template-columns:1fr}.steps h2{grid-column:auto}.steps{padding:35px 18px 43px}}
