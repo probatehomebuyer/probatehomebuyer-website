@@ -39,8 +39,9 @@ h1{max-width:630px;margin:0 0 20px;font-size:clamp(42px,4.3vw,64px);line-height:
 .estimate input{min-width:0;flex:1;min-height:56px;padding:0 17px;border:1px solid #cfd5d6;border-radius:4px;background:#fff;color:#1a3143;font:inherit;font-size:16px}
 .estimate button{min-width:205px;min-height:56px;padding:11px 18px;border:1px solid var(--navy);border-radius:4px;background:var(--navy);color:#fff;cursor:pointer;font:inherit;font-size:14px;line-height:1.25;font-weight:750}
 .estimate button:hover{background:#244b64}
-.assurances{display:flex;flex-wrap:wrap;gap:9px 18px;margin:18px 0 0;padding:0;list-style:none;color:#556470;font-size:12px}
-.assurances li{display:flex;align-items:center;gap:7px}.assurances li:before{content:"✓";color:#53725a;font-weight:900}
+.assurances{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:20px 0 0;padding:16px 0 0;border-top:1px solid #e5e1d8;list-style:none;color:#475965;font-size:12px}
+.assurances li{display:flex;align-items:flex-start;gap:9px;line-height:1.4;font-weight:650}
+.assurances li:before{content:"✓";display:grid;place-items:center;flex:0 0 22px;width:22px;height:22px;border:1px solid #d8e2d9;border-radius:50%;background:#edf3ed;color:#42634c;font-size:12px;font-weight:800;line-height:1}
 .hero-visual{position:relative;min-height:558px;background:#e2dcd1;overflow:hidden}
 .hero-visual img{width:100%;height:100%;object-fit:cover;object-position:center 52%;filter:saturate(.86) contrast(.98)}
 .trust-row{border-bottom:1px solid var(--line);background:#fff}
@@ -75,9 +76,9 @@ section.content-section{padding:85px 0}
 .help-image{width:100%;height:430px;object-fit:cover;filter:saturate(.87)}
 .help-copy h2{font-size:clamp(33px,3vw,45px);line-height:1.2;margin:0 0 18px}
 .help-copy p:not(.eyebrow){color:var(--muted);max-width:500px;margin:0 0 20px;font-size:15px}
-.help-copy ul{margin:0 0 26px;padding:0;list-style:none;display:grid;gap:14px;font-size:14px}
-.help-copy li{padding:0 0 13px;border-bottom:1px solid var(--line)}
-.help-copy li:before{content:"—";color:#ad8e5b;margin-right:13px}
+.help-copy ul{margin:0 0 28px;padding:0;list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:28px;row-gap:0;font-size:14px}
+.help-copy li{position:relative;padding:16px 4px 16px 24px;border-bottom:1px solid var(--line);line-height:1.5}
+.help-copy li:before{content:"";position:absolute;top:24px;left:0;width:8px;height:8px;border-radius:50%;background:#b79b69}
 .minor-links{display:flex;gap:21px;flex-wrap:wrap}
 .faq{background:#f7f8f7}
 .faq h2{font-size:clamp(32px,3vw,44px);margin-bottom:30px}
@@ -138,7 +139,9 @@ section.content-section{padding:85px 0}
  .hero-lead{font-size:15px;line-height:1.6;margin-bottom:22px}
  .estimate-row{display:grid;grid-template-columns:1fr;gap:9px}
  .estimate input,.estimate button{min-height:52px;width:100%}
- .assurances{font-size:11px;gap:6px 12px}
+ .assurances{grid-template-columns:1fr 1fr;gap:11px 15px;font-size:11.5px;margin-top:18px;padding-top:15px}
+ .assurances li:last-child{grid-column:1/-1}
+ .assurances li:before{width:20px;height:20px;flex-basis:20px}
  .hero-visual{height:245px;min-height:245px}
  .trust-inner{font-size:11px;gap:7px 17px}
  section.content-section{padding:56px 0}
@@ -156,7 +159,9 @@ section.content-section{padding:85px 0}
  .step h3{font-size:17px}.step p{font-size:13px}
  .help-grid{grid-template-columns:1fr;gap:25px}
  .help-image{height:260px}
- .help-copy li{font-size:13px}
+ .help-copy ul{grid-template-columns:1fr;gap:0}
+ .help-copy li{font-size:13px;padding:13px 4px 13px 22px}
+ .help-copy li:before{top:21px}
  .faq h2{font-size:35px}.faq-items summary{font-size:14px}
  .final{padding:49px 0}.final-grid{display:block}.final h2{font-size:36px}
  .final .button{width:100%;margin-top:22px}
