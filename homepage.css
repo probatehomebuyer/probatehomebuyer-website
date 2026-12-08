@@ -185,3 +185,27 @@ section.content-section{padding:85px 0}
 .cookie-banner button{min-height:42px;padding:9px 19px;background:#183448;color:#fff;font:700 13px/1.3 inherit;font-family:inherit;font-weight:700;border:0;border-radius:4px;cursor:pointer}
 @media(max-width:640px){.whatsapp-chat{right:12px;bottom:12px;width:48px;height:48px}.cookie-banner{left:10px;right:10px;bottom:10px;padding:14px;align-items:stretch;gap:12px;flex-direction:column}.cookie-banner button{width:100%;min-height:43px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.button,.small-button{transition:none}}
+
+/* Header stabilisation: always reserve sufficient space for navigation and CTA.
+   The desktop menu is intentionally shorter, with all guides in its submenu. */
+@media(min-width:1081px){
+  .header-inner{gap:20px}
+  .nav{display:flex;align-items:center;flex:0 1 auto;min-width:0;gap:clamp(10px,1.15vw,19px);margin-left:auto}
+  .nav>a,.nav-more>summary{display:inline-flex;align-items:center;flex:0 0 auto;min-height:44px;font-size:12px;line-height:1.25;white-space:nowrap}
+  .nav-more{flex:0 0 auto;min-width:max-content}
+  .nav-more>summary{gap:6px;cursor:pointer;list-style:none!important;list-style-type:none!important;white-space:nowrap}
+  .nav-more>summary::marker{content:""}
+  .nav-more>summary::-webkit-details-marker{display:none!important}
+  .nav-more .more-links{top:calc(100% + 3px);z-index:60}
+  .header-cta{display:flex;flex:0 0 auto;gap:0;margin-left:4px}
+  .header-call{display:none}
+  .header-cta .small-button{box-sizing:border-box;display:inline-flex;flex:0 0 auto;min-width:153px;min-height:46px;padding:10px 17px;white-space:nowrap;text-align:center;line-height:1.2;font-size:12px;font-weight:750}
+  .hero-grid{width:min(1160px,calc(100% - 64px));margin-inline:auto;grid-template-columns:minmax(0,1.03fr) minmax(0,.97fr);gap:44px}
+  .hero-visual{width:100%;max-width:100%;height:450px}
+}
+@media(min-width:1081px) and (max-width:1210px){
+  .header-inner{gap:12px}
+  .nav{gap:10px}
+  .nav>a,.nav-more>summary{font-size:11.5px}
+  .header-cta .small-button{min-width:144px;padding-inline:12px}
+}
