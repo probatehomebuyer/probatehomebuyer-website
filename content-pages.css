@@ -1,0 +1,112 @@
+/* Probate Home Buyer editorial and regional content layouts, 2026-12-08 */
+.phb-content-page{color:#253947;background:#fff}
+.phb-breadcrumb{margin:0 0 14px;color:#6d7e87;font-size:12px;line-height:1.5}
+.phb-breadcrumb a{text-decoration:none;border-bottom:1px solid #d5c8b4;color:#415868}
+.phb-breadcrumb a:hover{color:#96743e}
+.phb-content-hero{background:#f8f6f1;padding:59px 22px 62px}
+.phb-content-hero-inner{width:min(100%,795px);margin:0 auto;text-align:center}
+.phb-content-hero .phb-breadcrumb{text-align:center}
+.phb-hero-label{margin:0 0 13px;color:#94723e;font-size:11px;font-weight:800;letter-spacing:.14em;text-transform:uppercase}
+.phb-content-hero h1{max-width:none;margin:0 auto 16px;color:#102a3d;font:500 clamp(39px,4.1vw,58px)/1.14 Georgia,"Times New Roman",serif;letter-spacing:-.035em;text-align:center}
+.phb-hero-intro{width:min(100%,620px);margin:0 auto;color:#5c707b;font-size:16px;line-height:1.7;text-align:center}
+.phb-hero-date{margin:14px 0 0;color:#997c52;font-size:12px;line-height:1.5}
+.phb-content-section{padding:66px 20px 73px;background:#fff}
+.phb-reading{width:min(100%,790px);margin:0 auto}
+.phb-reading h2,.phb-reading h3,.phb-reading h4{color:#102a3d;letter-spacing:-.025em}
+.phb-reading h2{margin:38px 0 13px;font:500 clamp(26px,2.7vw,35px)/1.2 Georgia,"Times New Roman",serif}
+.phb-reading h3{margin:28px 0 11px;font-size:19px;font-weight:740;line-height:1.35}
+.phb-reading h4{margin:23px 0 9px;font-size:16px;font-weight:750}
+.phb-reading>h2:first-child,.phb-reading>.article-meta+h2{margin-top:0}
+.phb-reading p,.phb-reading li{font-size:15px;line-height:1.83;color:#576b77}
+.phb-reading p{margin:0 0 15px}
+.phb-reading li{margin:7px 0}
+.phb-reading ul,.phb-reading ol{margin:11px 0 25px;padding-left:25px}
+.phb-reading a{color:#193b50;text-decoration:underline;text-decoration-color:#c4a16d;text-underline-offset:3px}
+.phb-reading a:hover{color:#96713e}
+.phb-reading strong{color:#274253}
+.phb-reading img{max-width:100%;height:auto}
+.phb-reading table{width:100%;border-collapse:collapse;margin:24px 0;font-size:14px}
+.phb-reading td,.phb-reading th{padding:12px;border-bottom:1px solid #e4e0d8;text-align:left;vertical-align:top}
+.phb-reading blockquote{margin:28px 0;padding:15px 0 15px 22px;border-left:3px solid #b79b6c;color:#4e6472;line-height:1.7;background:transparent}
+.phb-reading blockquote p{margin:0}
+.phb-reading .article-meta,.phb-reading .article-date{font-size:11px;letter-spacing:.04em;color:#9a784b;margin:0 0 13px}
+.phb-reading .note,.phb-reading .disclaimer-box{padding-top:15px;margin:26px 0;border-top:1px solid #e2ded7;color:#73828a;font-size:12px;line-height:1.65}
+.phb-reading .note p,.phb-reading .disclaimer-box p{font-size:12px}
+.phb-reading .info-callout,.phb-reading .guide-note{margin:24px 0;padding:17px 19px;background:#f8f6f1;border-left:3px solid #b99a63;border-radius:2px;color:#40586a;font-size:14px;line-height:1.7}
+.phb-reading .process-box{margin:29px 0;padding:24px 25px;background:#f8f6f1;border:1px solid #ebe7df;border-radius:4px}
+.phb-reading .process-box h3{margin-top:0}
+.phb-reading .mini-steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px}
+.phb-reading .mini-steps p{font-size:13px;margin-top:8px}
+.phb-reading .related-links{border-top:1px solid #e1ddd5;margin:31px 0 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 25px}
+.phb-reading .related-links a{padding:12px 0;border-bottom:1px solid #e1ddd5;text-decoration:none;font-size:13px;font-weight:700;line-height:1.5}
+.phb-reading details.faq-item{border-bottom:1px solid #e2ded7}
+.phb-reading details.faq-item:first-of-type{border-top:1px solid #e2ded7}
+.phb-reading details.faq-item summary{padding:18px 0;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:12px;list-style:none;font-size:15px;font-weight:700;color:#203b4d}
+.phb-reading details.faq-item summary::-webkit-details-marker{display:none}
+.phb-reading .faq-plus{font-size:20px;color:#ad9061}
+.phb-reading .faq-content{padding:0 0 18px}
+.phb-reading .faq-content p{font-size:14px}
+.phb-reading .trust-proof-list,.phb-reading .trust-guide-grid,.phb-reading .seo-card-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px;margin:22px 0}
+.phb-reading .trust-proof-list>*,.phb-reading .seo-card-grid>*{border-top:1px solid #e1ddd5;padding:15px 0}
+.phb-reading .seo-card{background:none;border-radius:0}
+.phb-reading .seo-card h3{margin-top:0}
+.phb-reading .seo-cta-strip,.phb-reading .phb-article-offer{display:none}
+.phb-region-main{background:#fff}
+.phb-region-wrap{width:min(1080px,calc(100% - 64px));margin:0 auto}
+.phb-region-intro{padding:67px 0 72px}
+.phb-region-grid{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);gap:75px}
+.phb-region-main h2{margin:0 0 18px;color:#102a3d;font:500 clamp(29px,3.1vw,40px)/1.23 Georgia,"Times New Roman",serif;letter-spacing:-.025em}
+.phb-region-main h3{color:#1d3e52;margin:0 0 12px;font-size:17px;line-height:1.4}
+.phb-region-main p,.phb-region-main li{margin:0 0 15px;color:#5e717c;font-size:15px;line-height:1.75}
+.phb-region-main p:last-child{margin-bottom:0}
+.phb-region-aside{border-top:1px solid #e1ddd5;padding-top:21px}
+.phb-region-aside h3{margin:0 0 12px;font-size:18px}
+.phb-region-local{padding:62px 0 68px;background:#f8f6f1}
+.phb-region-towns{margin-top:28px;padding-top:21px;border-top:1px solid #d9d5cc}
+.phb-region-towns h3{margin:0 0 10px}
+.phb-region-step{padding:61px 0 72px}
+.phb-region-step h2{margin:0 0 28px}
+.phb-step-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:35px}
+.phb-step{border-top:1px solid #e0ddd7;padding-top:19px}
+.phb-step small{display:block;color:#a78c5f;font:500 26px/1.2 Georgia,"Times New Roman",serif;margin-bottom:15px}
+.phb-step h3{margin:0 0 8px}
+.phb-step p{font-size:14px;line-height:1.72}
+.phb-inline-link{color:#183448!important;text-decoration:underline;text-underline-offset:3px;text-decoration-color:#c5a876}
+.phb-related{padding:42px 20px 50px;background:#f8f6f1}
+.phb-related-wrap{width:min(790px,100%);margin:0 auto}
+.phb-related h2{margin:0 0 17px;color:#102a3d;font:500 29px/1.23 Georgia,"Times New Roman",serif}
+.phb-related-grid{border-top:1px solid #dedbd4}
+.phb-related-grid a{display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:56px;padding:12px 2px;border-bottom:1px solid #dedbd4;text-decoration:none;color:#193d51;font-size:14px;line-height:1.4;font-weight:700}
+.phb-related-grid a:hover{color:#967440}
+.phb-related-grid a span:last-child{flex:0 0 auto;color:#aa8d5c;font-size:18px;font-weight:400}
+.phb-content-close{background:#183448;padding:50px 20px 55px;text-align:center}
+.phb-content-close-inner{width:min(680px,100%);margin:0 auto}
+.phb-content-close h2{margin:0 0 11px;color:#fff;font:500 clamp(28px,2.85vw,38px)/1.23 Georgia,"Times New Roman",serif;letter-spacing:-.03em}
+.phb-content-close p{max-width:510px;margin:0 auto 23px;color:#d8e1e6;font-size:14px;line-height:1.72}
+.phb-content-close a{display:inline-flex;justify-content:center;align-items:center;gap:12px;min-height:51px;padding:12px 22px;border:1px solid #fff;border-radius:4px;background:#fff;color:#183448;text-decoration:none;font-size:14px;font-weight:750}
+.phb-content-close a:hover{background:#eeeae2}
+@media(max-width:900px){.phb-region-grid{gap:33px}.phb-region-wrap{width:min(calc(100% - 40px),760px)}.phb-step-grid{gap:20px}}
+@media(max-width:680px){
+ .phb-content-hero{padding:39px 17px 44px}
+ .phb-content-hero h1{font-size:clamp(36px,9vw,47px)}
+ .phb-hero-intro{font-size:14px;line-height:1.64}
+ .phb-content-section{padding:38px 18px 44px}
+ .phb-reading h2{font-size:29px}
+ .phb-reading h3{font-size:17px}
+ .phb-reading p,.phb-reading li{font-size:14px;line-height:1.76}
+ .phb-reading .mini-steps,.phb-reading .related-links,.phb-reading .trust-proof-list,.phb-reading .trust-guide-grid,.phb-reading .seo-card-grid{grid-template-columns:1fr}
+ .phb-reading .process-box{padding:18px 17px}
+ .phb-region-wrap{width:calc(100% - 36px)}
+ .phb-region-grid{grid-template-columns:1fr;gap:24px}
+ .phb-region-intro,.phb-region-step,.phb-region-local{padding:39px 0 45px}
+ .phb-region-main h2{font-size:30px}
+ .phb-region-main p,.phb-region-main li{font-size:14px;line-height:1.73}
+ .phb-step-grid{grid-template-columns:1fr;gap:19px}
+ .phb-step{padding-top:14px}
+ .phb-region-towns{margin-top:18px}
+ .phb-related{padding:36px 18px 43px}
+ .phb-related h2{font-size:27px}
+ .phb-content-close{padding:41px 18px 45px}
+ .phb-content-close h2{font-size:32px}
+ .phb-content-close a{width:100%}
+}
